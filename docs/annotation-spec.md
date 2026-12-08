@@ -26,7 +26,7 @@
 3. 时间轴按中文口播 4.2 字/秒估算，再按轮次取整，误差控制在 5% 内；同一期内 `start_ms` 严格递增。
 4. 说话人只能是 `host`（主持）/ `guest`（嘉宾）/ `lecturer`（主讲），`speaker_id` 为 `S1..S4`；`speaker_name` 必须带「（虚构）」。
 5. 每期 2–4 位说话人：对谈 2 位，现场版 3–4 位，讲座 2 位（主讲 + 主持）。同一位说话人在全期固定用同一个 `speaker_id` 与同一档音色。
-6. 音色字段 `voice` 取 `zh-CN-Huihui` / `zh-CN-Yaoyao` / `zh-CN-Kangkang`（Windows 本机 OneCore 中文音色），`rate` 为百分数字符串（如 `1.00`），`pitch` 为 `±N%`。合成参数见 `tools/tts_build.py`。
+6. 音色字段 `voice` 取 `zh-CN-Huihui` / `zh-CN-Yaoyao` / `zh-CN-Kangkang`（Windows 本机 OneCore 中文音色，共 3 个），`rate` 为倍率字符串（如 `1.00`），`pitch` 为 `±N%`。4 位说话人的现场版允许两位说话人共用同一基础音色，但必须用 `rate`/`pitch` 拉开差别（如 ep07 的 S2 0.98/+0% 与 S4 1.06/+8%），保证听感可区分。合成参数见 `tools/tts_build.py`。
 
 ## 4. 章节黄金边界
 

@@ -9,7 +9,7 @@
 | AC1 12 期 × JSON Schema 校验 | `python tools/validate_schema.py` | `episodes=12 files_ok=25 files_failed=0` |
 | AC2 敏感片段 ≥60、三类各 ≥15 | `python tools/stats_sensitive.py` | `sensitive_total=72`、三类各 24、`PASS` |
 | AC3 复查覆盖 ≥20%、边界一致率 ≥85% | `python tools/review_agreement.py` | `coverage=25.0%`、`agreement=100.0%`、`PASS` |
-| AC4 无真实手机号格式 | `python tools/scan_phone.py` | `phone_like_hits=0` |
+| AC4 无真实手机号格式 | `python tools/scan_phone.py` | `phone_like_hits=0`（扫描 54 个文本文件） |
 
 ## 目录结构
 
@@ -126,7 +126,7 @@ python -m pytest -q
 
 - 音色来源：Windows 本机 OneCore 中文语音，走 `Windows.Media.SpeechSynthesis`（PowerShell 5.1），SSML `prosody` 调 `rate`/`pitch` 区分说话人；不调用任何云 TTS。
 - 采样参数：16 kHz / 16-bit / 单声道 PCM WAV，与 `sample_rate_hz` 一致。
-- 覆盖范围：ep04（2 音色）、ep07（4 音色）、ep10（2 音色），**每期只合成开场约 3 分钟**（11–16 个 chunk），用于转写与说话人分离评测的可听样例；完整一期约 35–44 分钟、单文件约 70 MB，不适合随仓库分发。
+- 覆盖范围：ep04（2 位说话人，Huihui + Kangkang）、ep07（4 位说话人，Huihui / Kangkang×2 / Yaoyao，其中 S2 与 S4 同用 Kangkang，靠 `rate` 0.98 vs 1.06 与 `pitch` +0% vs +8% 区分）、ep10（2 位说话人）；**每期只合成开场约 3 分钟**（11–16 个 chunk），用于转写与说话人分离评测的可听样例；完整一期约 35–44 分钟、单文件约 70 MB，不适合随仓库分发。
 - 重建：`python tools/tts_build.py --episodes ep04 ep07 ep10 --minutes 3`（加 `--minutes 40` 可合成全时长；需要 `powershell.exe` 与中文语音包）。
 - `.meta.json` 记录每个 chunk 的时间轴与对应 `segment_ids`，可直接用于对齐评测。
 
