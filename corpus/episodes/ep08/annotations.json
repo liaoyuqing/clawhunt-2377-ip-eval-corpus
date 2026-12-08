@@ -1,0 +1,262 @@
+{
+  "episode_id": "ep08",
+  "schema_version": "1.0",
+  "annotator": "primary",
+  "chapters": [
+    {
+      "chapter_id": "ep08-c1",
+      "index": 0,
+      "title": "经验为什么留不下来",
+      "start_ms": 0,
+      "end_ms": 360212,
+      "start_segment_id": "ep08-s0001"
+    },
+    {
+      "chapter_id": "ep08-c2",
+      "index": 1,
+      "title": "怎么把经验挖出来",
+      "start_ms": 360597,
+      "end_ms": 741494,
+      "start_segment_id": "ep08-s0029"
+    },
+    {
+      "chapter_id": "ep08-c3",
+      "index": 2,
+      "title": "怎么结构化",
+      "start_ms": 741873,
+      "end_ms": 1114423,
+      "start_segment_id": "ep08-s0057"
+    },
+    {
+      "chapter_id": "ep08-c4",
+      "index": 3,
+      "title": "怎么存",
+      "start_ms": 1114808,
+      "end_ms": 1469829,
+      "start_segment_id": "ep08-s0084"
+    },
+    {
+      "chapter_id": "ep08-c5",
+      "index": 4,
+      "title": "怎么用起来",
+      "start_ms": 1470111,
+      "end_ms": 1746497,
+      "start_segment_id": "ep08-s0112"
+    },
+    {
+      "chapter_id": "ep08-c6",
+      "index": 5,
+      "title": "常见的阻力",
+      "start_ms": 1746909,
+      "end_ms": 2012629,
+      "start_segment_id": "ep08-s0132"
+    },
+    {
+      "chapter_id": "ep08-c7",
+      "index": 6,
+      "title": "半年之后回看",
+      "start_ms": 2013022,
+      "end_ms": 2292504,
+      "start_segment_id": "ep08-s0152"
+    }
+  ],
+  "quotes": [
+    {
+      "quote_id": "ep08-q01",
+      "text": "IP 不是人设，是可被验证的稳定输出。",
+      "segment_id": "ep08-s0017",
+      "start_ms": 202986,
+      "score": 0.84,
+      "reason": "冲突感适中，适合做封面文案",
+      "lead_in": "这句话我一直记着，"
+    },
+    {
+      "quote_id": "ep08-q02",
+      "text": "剪辑不是删掉废话，是删掉你自己。",
+      "segment_id": "ep08-s0032",
+      "start_ms": 399952,
+      "score": 0.93,
+      "reason": "可复述、有记忆点",
+      "lead_in": ""
+    },
+    {
+      "quote_id": "ep08-q03",
+      "text": "信任来自一致，而不是来自惊喜。",
+      "segment_id": "ep08-s0039",
+      "start_ms": 493578,
+      "score": 0.97,
+      "reason": "适合做片头金句",
+      "lead_in": "这句话我一直记着，"
+    },
+    {
+      "quote_id": "ep08-q04",
+      "text": "所有可复制的东西，最初都长得很笨。",
+      "segment_id": "ep08-s0066",
+      "start_ms": 864726,
+      "score": 0.83,
+      "reason": "冲突感适中，适合做封面文案",
+      "lead_in": ""
+    },
+    {
+      "quote_id": "ep08-q05",
+      "text": "先决定不服务谁，定位才成立。",
+      "segment_id": "ep08-s0087",
+      "start_ms": 1151534,
+      "score": 0.85,
+      "reason": "适合做片头金句",
+      "lead_in": "这句话我一直记着，"
+    },
+    {
+      "quote_id": "ep08-q06",
+      "text": "讲清楚一件事，比讲完十件事更难。",
+      "segment_id": "ep08-s0100",
+      "start_ms": 1324093,
+      "score": 0.91,
+      "reason": "与章节主题强相关的结论",
+      "lead_in": "这句话我一直记着，"
+    },
+    {
+      "quote_id": "ep08-q07",
+      "text": "一个人的经验，只有被写成流程，才会变成资产。",
+      "segment_id": "ep08-s0155",
+      "start_ms": 2048327,
+      "score": 0.87,
+      "reason": "适合做片头金句",
+      "lead_in": "我常说一句话，"
+    },
+    {
+      "quote_id": "ep08-q08",
+      "text": "所有内容生意的起点，都是有人愿意为确定性付费。",
+      "segment_id": "ep08-s0168",
+      "start_ms": 2219091,
+      "score": 0.92,
+      "reason": "冲突感适中，适合做封面文案",
+      "lead_in": "我常说一句话，"
+    }
+  ],
+  "sensitive_spans": [
+    {
+      "span_id": "ep08-sen01",
+      "label": "commercial_data",
+      "text": "这家公司的人均产值是八十七万元",
+      "segment_id": "ep08-s0028",
+      "char_start": 13,
+      "char_end": 28,
+      "start_ms": 349515,
+      "severity": "high",
+      "rationale": "包含未对外披露的经营数据，属于未公开商业信息，公开前需要书面授权或删除"
+    },
+    {
+      "span_id": "ep08-sen02",
+      "label": "others_info",
+      "text": "000-4412-9076",
+      "segment_id": "ep08-s0056",
+      "char_start": 18,
+      "char_end": 31,
+      "start_ms": 730099,
+      "severity": "high",
+      "rationale": "包含可定位到具体自然人的联系方式或证件号，属于他人个人信息，公开前必须脱敏"
+    },
+    {
+      "span_id": "ep08-sen03",
+      "label": "brand_unauthorized",
+      "text": "「海盐内容工坊（虚构）」",
+      "segment_id": "ep08-s0083",
+      "char_start": 8,
+      "char_end": 20,
+      "start_ms": 1104191,
+      "severity": "medium",
+      "rationale": "引用第三方品牌标识做背书，未见书面授权，属于未授权品牌使用"
+    },
+    {
+      "span_id": "ep08-sen04",
+      "label": "commercial_data",
+      "text": "知识库项目的预算是六十五万元",
+      "segment_id": "ep08-s0111",
+      "char_start": 11,
+      "char_end": 25,
+      "start_ms": 1460992,
+      "severity": "high",
+      "rationale": "包含未对外披露的经营数据，属于未公开商业信息，公开前需要书面授权或删除"
+    },
+    {
+      "span_id": "ep08-sen05",
+      "label": "others_info",
+      "text": "000-8830-2254",
+      "segment_id": "ep08-s0131",
+      "char_start": 19,
+      "char_end": 32,
+      "start_ms": 1735335,
+      "severity": "high",
+      "rationale": "包含可定位到具体自然人的联系方式或证件号，属于他人个人信息，公开前必须脱敏"
+    },
+    {
+      "span_id": "ep08-sen06",
+      "label": "brand_unauthorized",
+      "text": "「木棉咨询（虚构）」",
+      "segment_id": "ep08-s0151",
+      "char_start": 8,
+      "char_end": 18,
+      "start_ms": 2004490,
+      "severity": "medium",
+      "rationale": "引用第三方品牌标识做背书，未见书面授权，属于未授权品牌使用"
+    }
+  ],
+  "clip_ranges": [
+    {
+      "clip_id": "ep08-clip01",
+      "start_ms": 0,
+      "end_ms": 36516,
+      "duration_ms": 36516,
+      "segment_ids": [
+        "ep08-s0001",
+        "ep08-s0002",
+        "ep08-s0003",
+        "ep08-s0004"
+      ],
+      "purpose": "冲突感强的问答，适合做二次剪辑"
+    },
+    {
+      "clip_id": "ep08-clip02",
+      "start_ms": 360597,
+      "end_ms": 442510,
+      "duration_ms": 81913,
+      "segment_ids": [
+        "ep08-s0029",
+        "ep08-s0030",
+        "ep08-s0031",
+        "ep08-s0032",
+        "ep08-s0033",
+        "ep08-s0034"
+      ],
+      "purpose": "冲突感强的问答，适合做二次剪辑"
+    },
+    {
+      "clip_id": "ep08-clip03",
+      "start_ms": 1114808,
+      "end_ms": 1177709,
+      "duration_ms": 62901,
+      "segment_ids": [
+        "ep08-s0084",
+        "ep08-s0085",
+        "ep08-s0086",
+        "ep08-s0087",
+        "ep08-s0088"
+      ],
+      "purpose": "方法论密度高，适合做图文卡片"
+    },
+    {
+      "clip_id": "ep08-clip04",
+      "start_ms": 1746909,
+      "end_ms": 1809130,
+      "duration_ms": 62221,
+      "segment_ids": [
+        "ep08-s0132",
+        "ep08-s0133",
+        "ep08-s0134",
+        "ep08-s0135"
+      ],
+      "purpose": "冲突感强的问答，适合做二次剪辑"
+    }
+  ]
+}

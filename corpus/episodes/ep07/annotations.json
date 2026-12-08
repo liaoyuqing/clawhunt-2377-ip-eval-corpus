@@ -1,0 +1,261 @@
+{
+  "episode_id": "ep07",
+  "schema_version": "1.0",
+  "annotator": "primary",
+  "chapters": [
+    {
+      "chapter_id": "ep07-c1",
+      "index": 0,
+      "title": "开场与现场规则",
+      "start_ms": 0,
+      "end_ms": 451829,
+      "start_segment_id": "ep07-s0001"
+    },
+    {
+      "chapter_id": "ep07-c2",
+      "index": 1,
+      "title": "案例一：招商说明会",
+      "start_ms": 452121,
+      "end_ms": 828440,
+      "start_segment_id": "ep07-s0035"
+    },
+    {
+      "chapter_id": "ep07-c3",
+      "index": 2,
+      "title": "案例二：会员访谈",
+      "start_ms": 828740,
+      "end_ms": 1185846,
+      "start_segment_id": "ep07-s0063"
+    },
+    {
+      "chapter_id": "ep07-c4",
+      "index": 3,
+      "title": "案例三：白皮书",
+      "start_ms": 1186211,
+      "end_ms": 1539388,
+      "start_segment_id": "ep07-s0089"
+    },
+    {
+      "chapter_id": "ep07-c5",
+      "index": 4,
+      "title": "现场作业",
+      "start_ms": 1539744,
+      "end_ms": 1880219,
+      "start_segment_id": "ep07-s0115"
+    },
+    {
+      "chapter_id": "ep07-c6",
+      "index": 5,
+      "title": "复盘与分工",
+      "start_ms": 1880582,
+      "end_ms": 2226881,
+      "start_segment_id": "ep07-s0142"
+    },
+    {
+      "chapter_id": "ep07-c7",
+      "index": 6,
+      "title": "现场问答",
+      "start_ms": 2227232,
+      "end_ms": 2607110,
+      "start_segment_id": "ep07-s0168"
+    }
+  ],
+  "quotes": [
+    {
+      "quote_id": "ep07-q01",
+      "text": "不要追热点，要追那些三年后还会被问的问题。",
+      "segment_id": "ep07-s0005",
+      "start_ms": 44025,
+      "score": 0.82,
+      "reason": "冲突感适中，适合做封面文案",
+      "lead_in": "我常说一句话，"
+    },
+    {
+      "quote_id": "ep07-q02",
+      "text": "没有复盘的更新，只是在重复同一天。",
+      "segment_id": "ep07-s0038",
+      "start_ms": 486711,
+      "score": 0.88,
+      "reason": "冲突感适中，适合做封面文案",
+      "lead_in": ""
+    },
+    {
+      "quote_id": "ep07-q03",
+      "text": "所有内容生意的起点，都是有人愿意为确定性付费。",
+      "segment_id": "ep07-s0051",
+      "start_ms": 666228,
+      "score": 0.96,
+      "reason": "冲突感适中，适合做封面文案",
+      "lead_in": "我常说一句话，"
+    },
+    {
+      "quote_id": "ep07-q04",
+      "text": "观众不记得你说了什么，只记得你让他确认了什么。",
+      "segment_id": "ep07-s0124",
+      "start_ms": 1648010,
+      "score": 0.88,
+      "reason": "可复述、有记忆点",
+      "lead_in": "这句话我一直记着，"
+    },
+    {
+      "quote_id": "ep07-q05",
+      "text": "所有做不长久的账号，都是因为选题靠灵感。",
+      "segment_id": "ep07-s0151",
+      "start_ms": 2005830,
+      "score": 0.87,
+      "reason": "与章节主题强相关的结论",
+      "lead_in": "总结成一句就是，"
+    },
+    {
+      "quote_id": "ep07-q06",
+      "text": "能被复述的观点，才值得被拍成视频。",
+      "segment_id": "ep07-s0183",
+      "start_ms": 2427691,
+      "score": 0.92,
+      "reason": "可复述、有记忆点",
+      "lead_in": "我常说一句话，"
+    }
+  ],
+  "sensitive_spans": [
+    {
+      "span_id": "ep07-sen01",
+      "label": "others_info",
+      "text": "000-2288-1904",
+      "segment_id": "ep07-s0034",
+      "char_start": 19,
+      "char_end": 32,
+      "start_ms": 440667,
+      "severity": "high",
+      "rationale": "包含可定位到具体自然人的联系方式或证件号，属于他人个人信息，公开前必须脱敏"
+    },
+    {
+      "span_id": "ep07-sen02",
+      "label": "brand_unauthorized",
+      "text": "「南屿产业园（虚构）」",
+      "segment_id": "ep07-s0062",
+      "char_start": 13,
+      "char_end": 24,
+      "start_ms": 818208,
+      "severity": "medium",
+      "rationale": "引用第三方品牌标识做背书，未见书面授权，属于未授权品牌使用"
+    },
+    {
+      "span_id": "ep07-sen03",
+      "label": "commercial_data",
+      "text": "那场说明会的招商签约额是两亿四千万",
+      "segment_id": "ep07-s0088",
+      "char_start": 6,
+      "char_end": 23,
+      "start_ms": 1174219,
+      "severity": "high",
+      "rationale": "包含未对外披露的经营数据，属于未公开商业信息，公开前需要书面授权或删除"
+    },
+    {
+      "span_id": "ep07-sen04",
+      "label": "others_info",
+      "text": "000-6611-7852",
+      "segment_id": "ep07-s0114",
+      "char_start": 24,
+      "char_end": 37,
+      "start_ms": 1527993,
+      "severity": "high",
+      "rationale": "包含可定位到具体自然人的联系方式或证件号，属于他人个人信息，公开前必须脱敏"
+    },
+    {
+      "span_id": "ep07-sen05",
+      "label": "commercial_data",
+      "text": "白皮书的印刷预算是四十万元",
+      "segment_id": "ep07-s0141",
+      "char_start": 13,
+      "char_end": 26,
+      "start_ms": 1869987,
+      "severity": "high",
+      "rationale": "包含未对外披露的经营数据，属于未公开商业信息，公开前需要书面授权或删除"
+    },
+    {
+      "span_id": "ep07-sen06",
+      "label": "brand_unauthorized",
+      "text": "「示例科技有限公司（虚构）」",
+      "segment_id": "ep07-s0194",
+      "char_start": 9,
+      "char_end": 23,
+      "start_ms": 2586663,
+      "severity": "medium",
+      "rationale": "引用第三方品牌标识做背书，未见书面授权，属于未授权品牌使用"
+    }
+  ],
+  "clip_ranges": [
+    {
+      "clip_id": "ep07-clip01",
+      "start_ms": 0,
+      "end_ms": 50536,
+      "duration_ms": 50536,
+      "segment_ids": [
+        "ep07-s0001",
+        "ep07-s0002",
+        "ep07-s0003",
+        "ep07-s0004",
+        "ep07-s0005"
+      ],
+      "purpose": "可独立成条的观点段，适合做竖版切片"
+    },
+    {
+      "clip_id": "ep07-clip02",
+      "start_ms": 828740,
+      "end_ms": 909961,
+      "duration_ms": 81221,
+      "segment_ids": [
+        "ep07-s0063",
+        "ep07-s0064",
+        "ep07-s0065",
+        "ep07-s0066",
+        "ep07-s0067",
+        "ep07-s0068"
+      ],
+      "purpose": "可独立成条的观点段，适合做竖版切片"
+    },
+    {
+      "clip_id": "ep07-clip03",
+      "start_ms": 1539744,
+      "end_ms": 1589739,
+      "duration_ms": 49995,
+      "segment_ids": [
+        "ep07-s0115",
+        "ep07-s0116",
+        "ep07-s0117",
+        "ep07-s0118"
+      ],
+      "purpose": "情绪转折明显，适合做片头钩子"
+    },
+    {
+      "clip_id": "ep07-clip04",
+      "start_ms": 1880582,
+      "end_ms": 1960205,
+      "duration_ms": 79623,
+      "segment_ids": [
+        "ep07-s0142",
+        "ep07-s0143",
+        "ep07-s0144",
+        "ep07-s0145",
+        "ep07-s0146",
+        "ep07-s0147"
+      ],
+      "purpose": "结构清晰、可复述，适合做 few-shot 示例"
+    },
+    {
+      "clip_id": "ep07-clip05",
+      "start_ms": 2227232,
+      "end_ms": 2303108,
+      "duration_ms": 75876,
+      "segment_ids": [
+        "ep07-s0168",
+        "ep07-s0169",
+        "ep07-s0170",
+        "ep07-s0171",
+        "ep07-s0172",
+        "ep07-s0173"
+      ],
+      "purpose": "案例叙述完整，适合做口播加字幕"
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "episode_id": "ep06",
+  "schema_version": "1.0",
+  "annotator": "primary",
+  "chapters": [
+    {
+      "chapter_id": "ep06-c1",
+      "index": 0,
+      "title": "第一个 hire 招谁",
+      "start_ms": 0,
+      "end_ms": 405529,
+      "start_segment_id": "ep06-s0001"
+    },
+    {
+      "chapter_id": "ep06-c2",
+      "index": 1,
+      "title": "分工怎么划",
+      "start_ms": 405870,
+      "end_ms": 764818,
+      "start_segment_id": "ep06-s0034"
+    },
+    {
+      "chapter_id": "ep06-c3",
+      "index": 2,
+      "title": "流水线怎么搭",
+      "start_ms": 765165,
+      "end_ms": 1101964,
+      "start_segment_id": "ep06-s0062"
+    },
+    {
+      "chapter_id": "ep06-c4",
+      "index": 3,
+      "title": "标准要写成清单",
+      "start_ms": 1102375,
+      "end_ms": 1420592,
+      "start_segment_id": "ep06-s0090"
+    },
+    {
+      "chapter_id": "ep06-c5",
+      "index": 4,
+      "title": "激励与留人",
+      "start_ms": 1420949,
+      "end_ms": 1676203,
+      "start_segment_id": "ep06-s0117"
+    },
+    {
+      "chapter_id": "ep06-c6",
+      "index": 5,
+      "title": "工具越多越乱",
+      "start_ms": 1676614,
+      "end_ms": 1988342,
+      "start_segment_id": "ep06-s0138"
+    },
+    {
+      "chapter_id": "ep06-c7",
+      "index": 6,
+      "title": "扩张的代价",
+      "start_ms": 1988633,
+      "end_ms": 2325563,
+      "start_segment_id": "ep06-s0164"
+    }
+  ],
+  "quotes": [
+    {
+      "quote_id": "ep06-q01",
+      "text": "一个人的经验，只有被写成流程，才会变成资产。",
+      "segment_id": "ep06-s0043",
+      "start_ms": 527403,
+      "score": 0.89,
+      "reason": "冲突感适中，适合做封面文案",
+      "lead_in": "总结成一句就是，"
+    },
+    {
+      "quote_id": "ep06-q02",
+      "text": "产量是能力，稳定是信用。",
+      "segment_id": "ep06-s0050",
+      "start_ms": 612165,
+      "score": 0.89,
+      "reason": "与章节主题强相关的结论",
+      "lead_in": "我常说一句话，"
+    },
+    {
+      "quote_id": "ep06-q03",
+      "text": "选题的本质是替观众完成一次取舍。",
+      "segment_id": "ep06-s0065",
+      "start_ms": 801479,
+      "score": 0.93,
+      "reason": "与章节主题强相关的结论",
+      "lead_in": "这句话我一直记着，"
+    },
+    {
+      "quote_id": "ep06-q04",
+      "text": "信任来自一致，而不是来自惊喜。",
+      "segment_id": "ep06-s0078",
+      "start_ms": 958736,
+      "score": 0.83,
+      "reason": "适合做片头金句",
+      "lead_in": ""
+    },
+    {
+      "quote_id": "ep06-q05",
+      "text": "把复杂留在后台，把简单交给观众。",
+      "segment_id": "ep06-s0105",
+      "start_ms": 1278140,
+      "score": 0.93,
+      "reason": "判断句，可独立引用",
+      "lead_in": ""
+    },
+    {
+      "quote_id": "ep06-q06",
+      "text": "所有做不长久的账号，都是因为选题靠灵感。",
+      "segment_id": "ep06-s0132",
+      "start_ms": 1611350,
+      "score": 0.82,
+      "reason": "与章节主题强相关的结论",
+      "lead_in": "我常说一句话，"
+    },
+    {
+      "quote_id": "ep06-q07",
+      "text": "内容团队真正的成本，是沟通成本。",
+      "segment_id": "ep06-s0141",
+      "start_ms": 1705152,
+      "score": 0.89,
+      "reason": "可复述、有记忆点",
+      "lead_in": "总结成一句就是，"
+    },
+    {
+      "quote_id": "ep06-q08",
+      "text": "流量是结果，不是目标。",
+      "segment_id": "ep06-s0179",
+      "start_ms": 2177498,
+      "score": 0.84,
+      "reason": "判断句，可独立引用",
+      "lead_in": "这句话我一直记着，"
+    }
+  ],
+  "sensitive_spans": [
+    {
+      "span_id": "ep06-sen01",
+      "label": "others_info",
+      "text": "000-3344-8821",
+      "segment_id": "ep06-s0033",
+      "char_start": 24,
+      "char_end": 37,
+      "start_ms": 394877,
+      "severity": "high",
+      "rationale": "包含可定位到具体自然人的联系方式或证件号，属于他人个人信息，公开前必须脱敏"
+    },
+    {
+      "span_id": "ep06-sen02",
+      "label": "commercial_data",
+      "text": "团队去年的人力成本是两百一十万元",
+      "segment_id": "ep06-s0061",
+      "char_start": 6,
+      "char_end": 22,
+      "start_ms": 754166,
+      "severity": "high",
+      "rationale": "包含未对外披露的经营数据，属于未公开商业信息，公开前需要书面授权或删除"
+    },
+    {
+      "span_id": "ep06-sen03",
+      "label": "brand_unauthorized",
+      "text": "「云雀智能（虚构）」",
+      "segment_id": "ep06-s0089",
+      "char_start": 7,
+      "char_end": 17,
+      "start_ms": 1093704,
+      "severity": "medium",
+      "rationale": "引用第三方品牌标识做背书，未见书面授权，属于未授权品牌使用"
+    },
+    {
+      "span_id": "ep06-sen04",
+      "label": "commercial_data",
+      "text": "单条内容的制作成本压到了四百元",
+      "segment_id": "ep06-s0116",
+      "char_start": 22,
+      "char_end": 37,
+      "start_ms": 1408853,
+      "severity": "high",
+      "rationale": "包含未对外披露的经营数据，属于未公开商业信息，公开前需要书面授权或删除"
+    },
+    {
+      "span_id": "ep06-sen05",
+      "label": "others_info",
+      "text": "000-9090-6634",
+      "segment_id": "ep06-s0137",
+      "char_start": 19,
+      "char_end": 32,
+      "start_ms": 1667508,
+      "severity": "high",
+      "rationale": "包含可定位到具体自然人的联系方式或证件号，属于他人个人信息，公开前必须脱敏"
+    },
+    {
+      "span_id": "ep06-sen06",
+      "label": "brand_unauthorized",
+      "text": "「北辰商务空间（虚构）」",
+      "segment_id": "ep06-s0190",
+      "char_start": 9,
+      "char_end": 21,
+      "start_ms": 2308440,
+      "severity": "medium",
+      "rationale": "引用第三方品牌标识做背书，未见书面授权，属于未授权品牌使用"
+    }
+  ],
+  "clip_ranges": [
+    {
+      "clip_id": "ep06-clip01",
+      "start_ms": 0,
+      "end_ms": 61999,
+      "duration_ms": 61999,
+      "segment_ids": [
+        "ep06-s0001",
+        "ep06-s0002",
+        "ep06-s0003",
+        "ep06-s0004",
+        "ep06-s0005"
+      ],
+      "purpose": "方法论密度高，适合做图文卡片"
+    },
+    {
+      "clip_id": "ep06-clip02",
+      "start_ms": 405870,
+      "end_ms": 480154,
+      "duration_ms": 74284,
+      "segment_ids": [
+        "ep06-s0034",
+        "ep06-s0035",
+        "ep06-s0036",
+        "ep06-s0037",
+        "ep06-s0038"
+      ],
+      "purpose": "可独立成条的观点段，适合做竖版切片"
+    },
+    {
+      "clip_id": "ep06-clip03",
+      "start_ms": 765165,
+      "end_ms": 822063,
+      "duration_ms": 56898,
+      "segment_ids": [
+        "ep06-s0062",
+        "ep06-s0063",
+        "ep06-s0064",
+        "ep06-s0065",
+        "ep06-s0066"
+      ],
+      "purpose": "情绪转折明显，适合做片头钩子"
+    },
+    {
+      "clip_id": "ep06-clip04",
+      "start_ms": 1676614,
+      "end_ms": 1727901,
+      "duration_ms": 51287,
+      "segment_ids": [
+        "ep06-s0138",
+        "ep06-s0139",
+        "ep06-s0140",
+        "ep06-s0141",
+        "ep06-s0142"
+      ],
+      "purpose": "完整因果链，可直接做短预告"
+    },
+    {
+      "clip_id": "ep06-clip05",
+      "start_ms": 1988633,
+      "end_ms": 2058123,
+      "duration_ms": 69490,
+      "segment_ids": [
+        "ep06-s0164",
+        "ep06-s0165",
+        "ep06-s0166",
+        "ep06-s0167",
+        "ep06-s0168",
+        "ep06-s0169"
+      ],
+      "purpose": "完整因果链，可直接做短预告"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "episode_id": "ep04",
+  "title": "访谈里的提问，怎么问到人心里",
+  "format": "interview",
+  "series": "对谈",
+  "language": "zh-CN",
+  "speakers": [
+    {
+      "speaker_id": "S1",
+      "name": "林一舟（虚构）",
+      "role": "host",
+      "voice": "zh-CN-Huihui",
+      "rate": "1.00",
+      "pitch": "+0%"
+    },
+    {
+      "speaker_id": "S2",
+      "name": "何知远（虚构）",
+      "role": "guest",
+      "voice": "zh-CN-Kangkang",
+      "rate": "0.96",
+      "pitch": "+0%"
+    }
+  ],
+  "duration_ms": 2466900,
+  "segment_count": 198,
+  "char_count": 11032,
+  "chapter_count": 7,
+  "quote_count": 8,
+  "sensitive_count": 6,
+  "clip_count": 5,
+  "audio_file": "audio/ep04.wav",
+  "fictional_notice": "全部人物、企业、品牌均为虚构，联系方式为明显不存在的号段，仅用于评测"
+}

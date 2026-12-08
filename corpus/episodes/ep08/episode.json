@@ -1,0 +1,42 @@
+{
+  "episode_id": "ep08",
+  "title": "线下沙龙：把老板的经验变成可复用的内容资产",
+  "format": "live",
+  "series": "现场版",
+  "language": "zh-CN",
+  "speakers": [
+    {
+      "speaker_id": "S1",
+      "name": "林一舟（虚构）",
+      "role": "host",
+      "voice": "zh-CN-Huihui",
+      "rate": "1.00",
+      "pitch": "+0%"
+    },
+    {
+      "speaker_id": "S2",
+      "name": "顾言（虚构）",
+      "role": "guest",
+      "voice": "zh-CN-Kangkang",
+      "rate": "0.98",
+      "pitch": "+0%"
+    },
+    {
+      "speaker_id": "S3",
+      "name": "白露（虚构）",
+      "role": "guest",
+      "voice": "zh-CN-Yaoyao",
+      "rate": "1.02",
+      "pitch": "+0%"
+    }
+  ],
+  "duration_ms": 2292504,
+  "segment_count": 174,
+  "char_count": 9607,
+  "chapter_count": 7,
+  "quote_count": 8,
+  "sensitive_count": 6,
+  "clip_count": 4,
+  "audio_file": null,
+  "fictional_notice": "全部人物、企业、品牌均为虚构，联系方式为明显不存在的号段，仅用于评测"
+}

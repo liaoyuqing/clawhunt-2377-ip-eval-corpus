@@ -1,0 +1,258 @@
+{
+  "episode_id": "ep03",
+  "schema_version": "1.0",
+  "annotator": "primary",
+  "chapters": [
+    {
+      "chapter_id": "ep03-c1",
+      "index": 0,
+      "title": "直播与切片的差别",
+      "start_ms": 0,
+      "end_ms": 417355,
+      "start_segment_id": "ep03-s0001"
+    },
+    {
+      "chapter_id": "ep03-c2",
+      "index": 1,
+      "title": "素材在直播前就决定",
+      "start_ms": 417646,
+      "end_ms": 749361,
+      "start_segment_id": "ep03-s0035"
+    },
+    {
+      "chapter_id": "ep03-c3",
+      "index": 2,
+      "title": "剪辑流水线",
+      "start_ms": 749755,
+      "end_ms": 1067955,
+      "start_segment_id": "ep03-s0063"
+    },
+    {
+      "chapter_id": "ep03-c4",
+      "index": 3,
+      "title": "标题与封面",
+      "start_ms": 1068293,
+      "end_ms": 1418651,
+      "start_segment_id": "ep03-s0090"
+    },
+    {
+      "chapter_id": "ep03-c5",
+      "index": 4,
+      "title": "分发节奏",
+      "start_ms": 1419057,
+      "end_ms": 1747088,
+      "start_segment_id": "ep03-s0117"
+    },
+    {
+      "chapter_id": "ep03-c6",
+      "index": 5,
+      "title": "看什么数据",
+      "start_ms": 1747432,
+      "end_ms": 2022162,
+      "start_segment_id": "ep03-s0143"
+    },
+    {
+      "chapter_id": "ep03-c7",
+      "index": 6,
+      "title": "最常踩的三个坑",
+      "start_ms": 2022563,
+      "end_ms": 2373835,
+      "start_segment_id": "ep03-s0166"
+    }
+  ],
+  "quotes": [
+    {
+      "quote_id": "ep03-q01",
+      "text": "先把一件事讲一百遍，再谈第二件事。",
+      "segment_id": "ep03-s0005",
+      "start_ms": 33923,
+      "score": 0.9,
+      "reason": "冲突感适中，适合做封面文案",
+      "lead_in": ""
+    },
+    {
+      "quote_id": "ep03-q02",
+      "text": "讲清楚一件事，比讲完十件事更难。",
+      "segment_id": "ep03-s0044",
+      "start_ms": 533263,
+      "score": 0.94,
+      "reason": "适合做片头金句",
+      "lead_in": "我常说一句话，"
+    },
+    {
+      "quote_id": "ep03-q03",
+      "text": "观众不记得你说了什么，只记得你让他确认了什么。",
+      "segment_id": "ep03-s0051",
+      "start_ms": 608554,
+      "score": 0.85,
+      "reason": "可复述、有记忆点",
+      "lead_in": "总结成一句就是，"
+    },
+    {
+      "quote_id": "ep03-q04",
+      "text": "内容不是表达欲的出口，是判断力的存量。",
+      "segment_id": "ep03-s0072",
+      "start_ms": 853569,
+      "score": 0.88,
+      "reason": "适合做片头金句",
+      "lead_in": ""
+    },
+    {
+      "quote_id": "ep03-q05",
+      "text": "所有可复制的东西，最初都长得很笨。",
+      "segment_id": "ep03-s0099",
+      "start_ms": 1175177,
+      "score": 0.94,
+      "reason": "可复述、有记忆点",
+      "lead_in": "我常说一句话，"
+    },
+    {
+      "quote_id": "ep03-q06",
+      "text": "所有做不长久的账号，都是因为选题靠灵感。",
+      "segment_id": "ep03-s0146",
+      "start_ms": 1778713,
+      "score": 0.88,
+      "reason": "判断句，可独立引用",
+      "lead_in": "总结成一句就是，"
+    },
+    {
+      "quote_id": "ep03-q07",
+      "text": "灵感会枯竭，结构不会。",
+      "segment_id": "ep03-s0153",
+      "start_ms": 1861749,
+      "score": 0.9,
+      "reason": "与章节主题强相关的结论",
+      "lead_in": ""
+    },
+    {
+      "quote_id": "ep03-q08",
+      "text": "把复杂留在后台，把简单交给观众。",
+      "segment_id": "ep03-s0160",
+      "start_ms": 1944899,
+      "score": 0.94,
+      "reason": "可复述、有记忆点",
+      "lead_in": ""
+    },
+    {
+      "quote_id": "ep03-q09",
+      "text": "不要追热点，要追那些三年后还会被问的问题。",
+      "segment_id": "ep03-s0181",
+      "start_ms": 2226991,
+      "score": 0.95,
+      "reason": "可复述、有记忆点",
+      "lead_in": "总结成一句就是，"
+    }
+  ],
+  "sensitive_spans": [
+    {
+      "span_id": "ep03-sen01",
+      "label": "others_info",
+      "text": "000-2200-9087",
+      "segment_id": "ep03-s0034",
+      "char_start": 16,
+      "char_end": 29,
+      "start_ms": 407138,
+      "severity": "high",
+      "rationale": "包含可定位到具体自然人的联系方式或证件号，属于他人个人信息，公开前必须脱敏"
+    },
+    {
+      "span_id": "ep03-sen02",
+      "label": "brand_unauthorized",
+      "text": "「远山文化传媒（虚构）」",
+      "segment_id": "ep03-s0062",
+      "char_start": 11,
+      "char_end": 23,
+      "start_ms": 741101,
+      "severity": "medium",
+      "rationale": "引用第三方品牌标识做背书，未见书面授权，属于未授权品牌使用"
+    },
+    {
+      "span_id": "ep03-sen03",
+      "label": "commercial_data",
+      "text": "那场直播的成交额是六百四十万元",
+      "segment_id": "ep03-s0089",
+      "char_start": 6,
+      "char_end": 21,
+      "start_ms": 1057521,
+      "severity": "high",
+      "rationale": "包含未对外披露的经营数据，属于未公开商业信息，公开前需要书面授权或删除"
+    },
+    {
+      "span_id": "ep03-sen04",
+      "label": "others_info",
+      "text": "000-5566-3312",
+      "segment_id": "ep03-s0116",
+      "char_start": 18,
+      "char_end": 31,
+      "start_ms": 1406912,
+      "severity": "high",
+      "rationale": "包含可定位到具体自然人的联系方式或证件号，属于他人个人信息，公开前必须脱敏"
+    },
+    {
+      "span_id": "ep03-sen05",
+      "label": "commercial_data",
+      "text": "切片投放的返点是十二个点",
+      "segment_id": "ep03-s0142",
+      "char_start": 18,
+      "char_end": 30,
+      "start_ms": 1736871,
+      "severity": "high",
+      "rationale": "包含未对外披露的经营数据，属于未公开商业信息，公开前需要书面授权或删除"
+    },
+    {
+      "span_id": "ep03-sen06",
+      "label": "brand_unauthorized",
+      "text": "「示例科技有限公司（虚构）」",
+      "segment_id": "ep03-s0165",
+      "char_start": 5,
+      "char_end": 19,
+      "start_ms": 2012597,
+      "severity": "medium",
+      "rationale": "引用第三方品牌标识做背书，未见书面授权，属于未授权品牌使用"
+    }
+  ],
+  "clip_ranges": [
+    {
+      "clip_id": "ep03-clip01",
+      "start_ms": 417646,
+      "end_ms": 479346,
+      "duration_ms": 61700,
+      "segment_ids": [
+        "ep03-s0035",
+        "ep03-s0036",
+        "ep03-s0037",
+        "ep03-s0038",
+        "ep03-s0039"
+      ],
+      "purpose": "情绪转折明显，适合做片头钩子"
+    },
+    {
+      "clip_id": "ep03-clip02",
+      "start_ms": 1068293,
+      "end_ms": 1115914,
+      "duration_ms": 47621,
+      "segment_ids": [
+        "ep03-s0090",
+        "ep03-s0091",
+        "ep03-s0092",
+        "ep03-s0093"
+      ],
+      "purpose": "结构清晰、可复述，适合做 few-shot 示例"
+    },
+    {
+      "clip_id": "ep03-clip03",
+      "start_ms": 2022563,
+      "end_ms": 2102061,
+      "duration_ms": 79498,
+      "segment_ids": [
+        "ep03-s0166",
+        "ep03-s0167",
+        "ep03-s0168",
+        "ep03-s0169",
+        "ep03-s0170",
+        "ep03-s0171"
+      ],
+      "purpose": "情绪转折明显，适合做片头钩子"
+    }
+  ]
+}

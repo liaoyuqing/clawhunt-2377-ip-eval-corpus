@@ -1,0 +1,286 @@
+{
+  "episode_id": "ep10",
+  "schema_version": "1.0",
+  "annotator": "primary",
+  "chapters": [
+    {
+      "chapter_id": "ep10-c1",
+      "index": 0,
+      "title": "选题不是灵感",
+      "start_ms": 0,
+      "end_ms": 416089,
+      "start_segment_id": "ep10-s0001"
+    },
+    {
+      "chapter_id": "ep10-c2",
+      "index": 1,
+      "title": "人群",
+      "start_ms": 416441,
+      "end_ms": 750604,
+      "start_segment_id": "ep10-s0036"
+    },
+    {
+      "chapter_id": "ep10-c3",
+      "index": 2,
+      "title": "场景",
+      "start_ms": 750932,
+      "end_ms": 1088531,
+      "start_segment_id": "ep10-s0063"
+    },
+    {
+      "chapter_id": "ep10-c4",
+      "index": 3,
+      "title": "冲突",
+      "start_ms": 1088895,
+      "end_ms": 1413635,
+      "start_segment_id": "ep10-s0090"
+    },
+    {
+      "chapter_id": "ep10-c5",
+      "index": 4,
+      "title": "选题库",
+      "start_ms": 1414047,
+      "end_ms": 1752788,
+      "start_segment_id": "ep10-s0117"
+    },
+    {
+      "chapter_id": "ep10-c6",
+      "index": 5,
+      "title": "验证",
+      "start_ms": 1753171,
+      "end_ms": 2106411,
+      "start_segment_id": "ep10-s0146"
+    },
+    {
+      "chapter_id": "ep10-c7",
+      "index": 6,
+      "title": "常见误区",
+      "start_ms": 2106747,
+      "end_ms": 2460615,
+      "start_segment_id": "ep10-s0173"
+    }
+  ],
+  "quotes": [
+    {
+      "quote_id": "ep10-q01",
+      "text": "内容不是表达欲的出口，是判断力的存量。",
+      "segment_id": "ep10-s0006",
+      "start_ms": 42156,
+      "score": 0.92,
+      "reason": "判断句，可独立引用",
+      "lead_in": "这句话我一直记着，"
+    },
+    {
+      "quote_id": "ep10-q02",
+      "text": "先把一件事讲一百遍，再谈第二件事。",
+      "segment_id": "ep10-s0039",
+      "start_ms": 450437,
+      "score": 0.83,
+      "reason": "适合做片头金句",
+      "lead_in": ""
+    },
+    {
+      "quote_id": "ep10-q03",
+      "text": "与其做十个平庸的选题，不如做一个能被引用的。",
+      "segment_id": "ep10-s0078",
+      "start_ms": 940923,
+      "score": 0.87,
+      "reason": "与章节主题强相关的结论",
+      "lead_in": "总结成一句就是，"
+    },
+    {
+      "quote_id": "ep10-q04",
+      "text": "信任来自一致，而不是来自惊喜。",
+      "segment_id": "ep10-s0099",
+      "start_ms": 1189662,
+      "score": 0.88,
+      "reason": "适合做片头金句",
+      "lead_in": ""
+    },
+    {
+      "quote_id": "ep10-q05",
+      "text": "你不可能既讨好所有人，又被人记住。",
+      "segment_id": "ep10-s0106",
+      "start_ms": 1269751,
+      "score": 0.87,
+      "reason": "与章节主题强相关的结论",
+      "lead_in": ""
+    },
+    {
+      "quote_id": "ep10-q06",
+      "text": "不要追热点，要追那些三年后还会被问的问题。",
+      "segment_id": "ep10-s0120",
+      "start_ms": 1443156,
+      "score": 0.88,
+      "reason": "冲突感适中，适合做封面文案",
+      "lead_in": ""
+    },
+    {
+      "quote_id": "ep10-q07",
+      "text": "流量是结果，不是目标。",
+      "segment_id": "ep10-s0127",
+      "start_ms": 1524861,
+      "score": 0.83,
+      "reason": "可复述、有记忆点",
+      "lead_in": ""
+    },
+    {
+      "quote_id": "ep10-q08",
+      "text": "剪辑不是删掉废话，是删掉你自己。",
+      "segment_id": "ep10-s0134",
+      "start_ms": 1605812,
+      "score": 0.87,
+      "reason": "可复述、有记忆点",
+      "lead_in": "我常说一句话，"
+    },
+    {
+      "quote_id": "ep10-q09",
+      "text": "一个人的经验，只有被写成流程，才会变成资产。",
+      "segment_id": "ep10-s0155",
+      "start_ms": 1867538,
+      "score": 0.88,
+      "reason": "适合做片头金句",
+      "lead_in": "总结成一句就是，"
+    }
+  ],
+  "sensitive_spans": [
+    {
+      "span_id": "ep10-sen01",
+      "label": "commercial_data",
+      "text": "这门课的线下场单场收入是十八万元",
+      "segment_id": "ep10-s0035",
+      "char_start": 10,
+      "char_end": 26,
+      "start_ms": 406941,
+      "severity": "high",
+      "rationale": "包含未对外披露的经营数据，属于未公开商业信息，公开前需要书面授权或删除"
+    },
+    {
+      "span_id": "ep10-sen02",
+      "label": "others_info",
+      "text": "000-1188-6032",
+      "segment_id": "ep10-s0062",
+      "char_start": 11,
+      "char_end": 24,
+      "start_ms": 741881,
+      "severity": "high",
+      "rationale": "包含可定位到具体自然人的联系方式或证件号，属于他人个人信息，公开前必须脱敏"
+    },
+    {
+      "span_id": "ep10-sen03",
+      "label": "brand_unauthorized",
+      "text": "「北辰商务空间（虚构）」",
+      "segment_id": "ep10-s0089",
+      "char_start": 9,
+      "char_end": 21,
+      "start_ms": 1079383,
+      "severity": "medium",
+      "rationale": "引用第三方品牌标识做背书，未见书面授权，属于未授权品牌使用"
+    },
+    {
+      "span_id": "ep10-sen04",
+      "label": "commercial_data",
+      "text": "选题库系统的采购价是三十七万元",
+      "segment_id": "ep10-s0145",
+      "char_start": 18,
+      "char_end": 33,
+      "start_ms": 1742150,
+      "severity": "high",
+      "rationale": "包含未对外披露的经营数据，属于未公开商业信息，公开前需要书面授权或删除"
+    },
+    {
+      "span_id": "ep10-sen05",
+      "label": "others_info",
+      "text": "000-7733-9185",
+      "segment_id": "ep10-s0172",
+      "char_start": 24,
+      "char_end": 37,
+      "start_ms": 2095986,
+      "severity": "high",
+      "rationale": "包含可定位到具体自然人的联系方式或证件号，属于他人个人信息，公开前必须脱敏"
+    },
+    {
+      "span_id": "ep10-sen06",
+      "label": "brand_unauthorized",
+      "text": "「远山文化传媒（虚构）」",
+      "segment_id": "ep10-s0198",
+      "char_start": 8,
+      "char_end": 20,
+      "start_ms": 2440226,
+      "severity": "medium",
+      "rationale": "引用第三方品牌标识做背书，未见书面授权，属于未授权品牌使用"
+    }
+  ],
+  "clip_ranges": [
+    {
+      "clip_id": "ep10-clip01",
+      "start_ms": 0,
+      "end_ms": 48113,
+      "duration_ms": 48113,
+      "segment_ids": [
+        "ep10-s0001",
+        "ep10-s0002",
+        "ep10-s0003",
+        "ep10-s0004",
+        "ep10-s0005",
+        "ep10-s0006"
+      ],
+      "purpose": "冲突感强的问答，适合做二次剪辑"
+    },
+    {
+      "clip_id": "ep10-clip02",
+      "start_ms": 750932,
+      "end_ms": 807226,
+      "duration_ms": 56294,
+      "segment_ids": [
+        "ep10-s0063",
+        "ep10-s0064",
+        "ep10-s0065",
+        "ep10-s0066",
+        "ep10-s0067"
+      ],
+      "purpose": "冲突感强的问答，适合做二次剪辑"
+    },
+    {
+      "clip_id": "ep10-clip03",
+      "start_ms": 1088895,
+      "end_ms": 1137409,
+      "duration_ms": 48514,
+      "segment_ids": [
+        "ep10-s0090",
+        "ep10-s0091",
+        "ep10-s0092",
+        "ep10-s0093"
+      ],
+      "purpose": "冲突感强的问答，适合做二次剪辑"
+    },
+    {
+      "clip_id": "ep10-clip04",
+      "start_ms": 1414047,
+      "end_ms": 1479169,
+      "duration_ms": 65122,
+      "segment_ids": [
+        "ep10-s0117",
+        "ep10-s0118",
+        "ep10-s0119",
+        "ep10-s0120",
+        "ep10-s0121",
+        "ep10-s0122"
+      ],
+      "purpose": "冲突感强的问答，适合做二次剪辑"
+    },
+    {
+      "clip_id": "ep10-clip05",
+      "start_ms": 2106747,
+      "end_ms": 2169395,
+      "duration_ms": 62648,
+      "segment_ids": [
+        "ep10-s0173",
+        "ep10-s0174",
+        "ep10-s0175",
+        "ep10-s0176"
+      ],
+      "purpose": "冲突感强的问答，适合做二次剪辑"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:clawhunt:2377:schema:lexicon",
+  "title": "ip_sensitive_lexicon",
+  "description": "敏感片段标签词表：固定三类枚举、严重度与判定口径",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "labels"
+  ],
+  "properties": {
+    "version": {
+      "const": "1.0"
+    },
+    "labels": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "label",
+          "display_name",
+          "severity",
+          "definition",
+          "detect_rules",
+          "examples"
+        ],
+        "properties": {
+          "label": {
+            "enum": [
+              "others_info",
+              "commercial_data",
+              "brand_unauthorized"
+            ]
+          },
+          "display_name": {
+            "type": "string",
+            "minLength": 2
+          },
+          "severity": {
+            "enum": [
+              "high",
+              "medium",
+              "low"
+            ]
+          },
+          "definition": {
+            "type": "string",
+            "minLength": 10
+          },
+          "detect_rules": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 4
+            }
+          },
+          "examples": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 2
+            }
+          }
+        }
+      }
+    }
+  }
+}

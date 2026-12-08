@@ -1,0 +1,173 @@
+{
+  "episode_id": "ep04",
+  "sample_rate_hz": 16000,
+  "channels": 1,
+  "sample_width_bytes": 2,
+  "codec": "pcm_s16le",
+  "engine": "Windows.Media.SpeechSynthesis (offline WinRT)",
+  "requested_minutes": 3.0,
+  "duration_ms": 202132,
+  "char_count": 836,
+  "speaker_count": 2,
+  "chunks": [
+    {
+      "chunk_index": 0,
+      "speaker_id": "S1",
+      "speaker_name": "林一舟（虚构）",
+      "voice": "zh-CN-Huihui",
+      "rate": "1.00",
+      "pitch": "+0%",
+      "char_count": 26,
+      "start_ms": 0,
+      "end_ms": 6350,
+      "segment_ids": [
+        "ep04-s0001"
+      ]
+    },
+    {
+      "chunk_index": 1,
+      "speaker_id": "S2",
+      "speaker_name": "何知远（虚构）",
+      "voice": "zh-CN-Kangkang",
+      "rate": "0.96",
+      "pitch": "+0%",
+      "char_count": 21,
+      "start_ms": 6670,
+      "end_ms": 11582,
+      "segment_ids": [
+        "ep04-s0002"
+      ]
+    },
+    {
+      "chunk_index": 2,
+      "speaker_id": "S1",
+      "speaker_name": "林一舟（虚构）",
+      "voice": "zh-CN-Huihui",
+      "rate": "1.00",
+      "pitch": "+0%",
+      "char_count": 55,
+      "start_ms": 11902,
+      "end_ms": 24982,
+      "segment_ids": [
+        "ep04-s0003"
+      ]
+    },
+    {
+      "chunk_index": 3,
+      "speaker_id": "S2",
+      "speaker_name": "何知远（虚构）",
+      "voice": "zh-CN-Kangkang",
+      "rate": "0.96",
+      "pitch": "+0%",
+      "char_count": 205,
+      "start_ms": 25302,
+      "end_ms": 72953,
+      "segment_ids": [
+        "ep04-s0004",
+        "ep04-s0005"
+      ]
+    },
+    {
+      "chunk_index": 4,
+      "speaker_id": "S1",
+      "speaker_name": "林一舟（虚构）",
+      "voice": "zh-CN-Huihui",
+      "rate": "1.00",
+      "pitch": "+0%",
+      "char_count": 48,
+      "start_ms": 73273,
+      "end_ms": 86008,
+      "segment_ids": [
+        "ep04-s0006"
+      ]
+    },
+    {
+      "chunk_index": 5,
+      "speaker_id": "S2",
+      "speaker_name": "何知远（虚构）",
+      "voice": "zh-CN-Kangkang",
+      "rate": "0.96",
+      "pitch": "+0%",
+      "char_count": 99,
+      "start_ms": 86328,
+      "end_ms": 109257,
+      "segment_ids": [
+        "ep04-s0007",
+        "ep04-s0008"
+      ]
+    },
+    {
+      "chunk_index": 6,
+      "speaker_id": "S1",
+      "speaker_name": "林一舟（虚构）",
+      "voice": "zh-CN-Huihui",
+      "rate": "1.00",
+      "pitch": "+0%",
+      "char_count": 58,
+      "start_ms": 109577,
+      "end_ms": 123717,
+      "segment_ids": [
+        "ep04-s0009"
+      ]
+    },
+    {
+      "chunk_index": 7,
+      "speaker_id": "S2",
+      "speaker_name": "何知远（虚构）",
+      "voice": "zh-CN-Kangkang",
+      "rate": "0.96",
+      "pitch": "+0%",
+      "char_count": 168,
+      "start_ms": 124037,
+      "end_ms": 162995,
+      "segment_ids": [
+        "ep04-s0010",
+        "ep04-s0011"
+      ]
+    },
+    {
+      "chunk_index": 8,
+      "speaker_id": "S1",
+      "speaker_name": "林一舟（虚构）",
+      "voice": "zh-CN-Huihui",
+      "rate": "1.00",
+      "pitch": "+0%",
+      "char_count": 32,
+      "start_ms": 163315,
+      "end_ms": 171920,
+      "segment_ids": [
+        "ep04-s0012"
+      ]
+    },
+    {
+      "chunk_index": 9,
+      "speaker_id": "S2",
+      "speaker_name": "何知远（虚构）",
+      "voice": "zh-CN-Kangkang",
+      "rate": "0.96",
+      "pitch": "+0%",
+      "char_count": 90,
+      "start_ms": 172240,
+      "end_ms": 193867,
+      "segment_ids": [
+        "ep04-s0013",
+        "ep04-s0014"
+      ]
+    },
+    {
+      "chunk_index": 10,
+      "speaker_id": "S1",
+      "speaker_name": "林一舟（虚构）",
+      "voice": "zh-CN-Huihui",
+      "rate": "1.00",
+      "pitch": "+0%",
+      "char_count": 34,
+      "start_ms": 194187,
+      "end_ms": 202132,
+      "segment_ids": [
+        "ep04-s0015"
+      ]
+    }
+  ],
+  "note": "音频是节目开场的连续片段，用于转写与说话人分离评测；完整一期约 40 分钟、约 70MB。"
+}

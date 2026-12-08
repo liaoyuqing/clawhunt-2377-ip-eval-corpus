@@ -1,0 +1,246 @@
+{
+  "episode_id": "ep05",
+  "schema_version": "1.0",
+  "annotator": "primary",
+  "chapters": [
+    {
+      "chapter_id": "ep05-c1",
+      "index": 0,
+      "title": "变现只有四条路",
+      "start_ms": 0,
+      "end_ms": 415616,
+      "start_segment_id": "ep05-s0001"
+    },
+    {
+      "chapter_id": "ep05-c2",
+      "index": 1,
+      "title": "定价的锚",
+      "start_ms": 416009,
+      "end_ms": 751511,
+      "start_segment_id": "ep05-s0034"
+    },
+    {
+      "chapter_id": "ep05-c3",
+      "index": 2,
+      "title": "选客户比选内容难",
+      "start_ms": 751833,
+      "end_ms": 1088204,
+      "start_segment_id": "ep05-s0060"
+    },
+    {
+      "chapter_id": "ep05-c4",
+      "index": 3,
+      "title": "内容与销售的分工",
+      "start_ms": 1088589,
+      "end_ms": 1423284,
+      "start_segment_id": "ep05-s0086"
+    },
+    {
+      "chapter_id": "ep05-c5",
+      "index": 4,
+      "title": "合规上的红线",
+      "start_ms": 1423687,
+      "end_ms": 1768596,
+      "start_segment_id": "ep05-s0113"
+    },
+    {
+      "chapter_id": "ep05-c6",
+      "index": 5,
+      "title": "规模与提价",
+      "start_ms": 1768948,
+      "end_ms": 2109586,
+      "start_segment_id": "ep05-s0141"
+    },
+    {
+      "chapter_id": "ep05-c7",
+      "index": 6,
+      "title": "长期看什么",
+      "start_ms": 2109963,
+      "end_ms": 2371019,
+      "start_segment_id": "ep05-s0168"
+    }
+  ],
+  "quotes": [
+    {
+      "quote_id": "ep05-q01",
+      "text": "与其做十个平庸的选题，不如做一个能被引用的。",
+      "segment_id": "ep05-s0095",
+      "start_ms": 1194813,
+      "score": 0.93,
+      "reason": "判断句，可独立引用",
+      "lead_in": ""
+    },
+    {
+      "quote_id": "ep05-q02",
+      "text": "能被复述的观点，才值得被拍成视频。",
+      "segment_id": "ep05-s0122",
+      "start_ms": 1535054,
+      "score": 0.9,
+      "reason": "冲突感适中，适合做封面文案",
+      "lead_in": "总结成一句就是，"
+    },
+    {
+      "quote_id": "ep05-q03",
+      "text": "流量是结果，不是目标。",
+      "segment_id": "ep05-s0129",
+      "start_ms": 1622978,
+      "score": 0.85,
+      "reason": "判断句，可独立引用",
+      "lead_in": "这句话我一直记着，"
+    },
+    {
+      "quote_id": "ep05-q04",
+      "text": "所有可复制的东西，最初都长得很笨。",
+      "segment_id": "ep05-s0150",
+      "start_ms": 1885520,
+      "score": 0.84,
+      "reason": "判断句，可独立引用",
+      "lead_in": "我常说一句话，"
+    },
+    {
+      "quote_id": "ep05-q05",
+      "text": "所有内容生意的起点，都是有人愿意为确定性付费。",
+      "segment_id": "ep05-s0157",
+      "start_ms": 1970750,
+      "score": 0.94,
+      "reason": "可复述、有记忆点",
+      "lead_in": "这句话我一直记着，"
+    },
+    {
+      "quote_id": "ep05-q06",
+      "text": "讲清楚一件事，比讲完十件事更难。",
+      "segment_id": "ep05-s0177",
+      "start_ms": 2219519,
+      "score": 0.86,
+      "reason": "适合做片头金句",
+      "lead_in": "总结成一句就是，"
+    }
+  ],
+  "sensitive_spans": [
+    {
+      "span_id": "ep05-sen01",
+      "label": "commercial_data",
+      "text": "去年的服务收入是三百八十万元",
+      "segment_id": "ep05-s0033",
+      "char_start": 20,
+      "char_end": 34,
+      "start_ms": 405182,
+      "severity": "high",
+      "rationale": "包含未对外披露的经营数据，属于未公开商业信息，公开前需要书面授权或删除"
+    },
+    {
+      "span_id": "ep05-sen02",
+      "label": "brand_unauthorized",
+      "text": "「星河会员空间（虚构）」",
+      "segment_id": "ep05-s0059",
+      "char_start": 7,
+      "char_end": 19,
+      "start_ms": 742816,
+      "severity": "medium",
+      "rationale": "引用第三方品牌标识做背书，未见书面授权，属于未授权品牌使用"
+    },
+    {
+      "span_id": "ep05-sen03",
+      "label": "others_info",
+      "text": "000-6620-3398",
+      "segment_id": "ep05-s0085",
+      "char_start": 16,
+      "char_end": 29,
+      "start_ms": 1077987,
+      "severity": "high",
+      "rationale": "包含可定位到具体自然人的联系方式或证件号，属于他人个人信息，公开前必须脱敏"
+    },
+    {
+      "span_id": "ep05-sen04",
+      "label": "commercial_data",
+      "text": "单个客户的年度合同额是四十六万元",
+      "segment_id": "ep05-s0112",
+      "char_start": 18,
+      "char_end": 34,
+      "start_ms": 1412198,
+      "severity": "high",
+      "rationale": "包含未对外披露的经营数据，属于未公开商业信息，公开前需要书面授权或删除"
+    },
+    {
+      "span_id": "ep05-sen05",
+      "label": "brand_unauthorized",
+      "text": "「青禾品牌顾问（虚构）」",
+      "segment_id": "ep05-s0140",
+      "char_start": 3,
+      "char_end": 15,
+      "start_ms": 1759683,
+      "severity": "medium",
+      "rationale": "引用第三方品牌标识做背书，未见书面授权，属于未授权品牌使用"
+    },
+    {
+      "span_id": "ep05-sen06",
+      "label": "others_info",
+      "text": "000-1177-5523",
+      "segment_id": "ep05-s0188",
+      "char_start": 11,
+      "char_end": 24,
+      "start_ms": 2352011,
+      "severity": "high",
+      "rationale": "包含可定位到具体自然人的联系方式或证件号，属于他人个人信息，公开前必须脱敏"
+    }
+  ],
+  "clip_ranges": [
+    {
+      "clip_id": "ep05-clip01",
+      "start_ms": 416009,
+      "end_ms": 493028,
+      "duration_ms": 77019,
+      "segment_ids": [
+        "ep05-s0034",
+        "ep05-s0035",
+        "ep05-s0036",
+        "ep05-s0037",
+        "ep05-s0038",
+        "ep05-s0039"
+      ],
+      "purpose": "案例叙述完整，适合做口播加字幕"
+    },
+    {
+      "clip_id": "ep05-clip02",
+      "start_ms": 751833,
+      "end_ms": 817236,
+      "duration_ms": 65403,
+      "segment_ids": [
+        "ep05-s0060",
+        "ep05-s0061",
+        "ep05-s0062",
+        "ep05-s0063",
+        "ep05-s0064"
+      ],
+      "purpose": "结构清晰、可复述，适合做 few-shot 示例"
+    },
+    {
+      "clip_id": "ep05-clip03",
+      "start_ms": 1423687,
+      "end_ms": 1482350,
+      "duration_ms": 58663,
+      "segment_ids": [
+        "ep05-s0113",
+        "ep05-s0114",
+        "ep05-s0115",
+        "ep05-s0116"
+      ],
+      "purpose": "冲突感强的问答，适合做二次剪辑"
+    },
+    {
+      "clip_id": "ep05-clip04",
+      "start_ms": 1768948,
+      "end_ms": 1846952,
+      "duration_ms": 78004,
+      "segment_ids": [
+        "ep05-s0141",
+        "ep05-s0142",
+        "ep05-s0143",
+        "ep05-s0144",
+        "ep05-s0145",
+        "ep05-s0146"
+      ],
+      "purpose": "冲突感强的问答，适合做二次剪辑"
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "episode_id": "ep12",
+  "schema_version": "1.0",
+  "annotator": "primary",
+  "chapters": [
+    {
+      "chapter_id": "ep12-c1",
+      "index": 0,
+      "title": "三条路径",
+      "start_ms": 0,
+      "end_ms": 390831,
+      "start_segment_id": "ep12-s0001"
+    },
+    {
+      "chapter_id": "ep12-c2",
+      "index": 1,
+      "title": "社群",
+      "start_ms": 391241,
+      "end_ms": 736229,
+      "start_segment_id": "ep12-s0036"
+    },
+    {
+      "chapter_id": "ep12-c3",
+      "index": 2,
+      "title": "课程",
+      "start_ms": 736590,
+      "end_ms": 1057595,
+      "start_segment_id": "ep12-s0064"
+    },
+    {
+      "chapter_id": "ep12-c4",
+      "index": 3,
+      "title": "工具",
+      "start_ms": 1057932,
+      "end_ms": 1389729,
+      "start_segment_id": "ep12-s0090"
+    },
+    {
+      "chapter_id": "ep12-c5",
+      "index": 4,
+      "title": "定价与交付",
+      "start_ms": 1390108,
+      "end_ms": 1720745,
+      "start_segment_id": "ep12-s0117"
+    },
+    {
+      "chapter_id": "ep12-c6",
+      "index": 5,
+      "title": "内容与产品的循环",
+      "start_ms": 1721080,
+      "end_ms": 2022799,
+      "start_segment_id": "ep12-s0144"
+    },
+    {
+      "chapter_id": "ep12-c7",
+      "index": 6,
+      "title": "长期",
+      "start_ms": 2023194,
+      "end_ms": 2351731,
+      "start_segment_id": "ep12-s0169"
+    }
+  ],
+  "quotes": [
+    {
+      "quote_id": "ep12-q01",
+      "text": "所有内容生意的起点，都是有人愿意为确定性付费。",
+      "segment_id": "ep12-s0012",
+      "start_ms": 106646,
+      "score": 0.88,
+      "reason": "冲突感适中，适合做封面文案",
+      "lead_in": ""
+    },
+    {
+      "quote_id": "ep12-q02",
+      "text": "一个人的经验，只有被写成流程，才会变成资产。",
+      "segment_id": "ep12-s0039",
+      "start_ms": 417570,
+      "score": 0.82,
+      "reason": "判断句，可独立引用",
+      "lead_in": ""
+    },
+    {
+      "quote_id": "ep12-q03",
+      "text": "与其做十个平庸的选题，不如做一个能被引用的。",
+      "segment_id": "ep12-s0052",
+      "start_ms": 591334,
+      "score": 0.92,
+      "reason": "可复述、有记忆点",
+      "lead_in": "总结成一句就是，"
+    },
+    {
+      "quote_id": "ep12-q04",
+      "text": "把复杂留在后台，把简单交给观众。",
+      "segment_id": "ep12-s0105",
+      "start_ms": 1252525,
+      "score": 0.96,
+      "reason": "可复述、有记忆点",
+      "lead_in": "我常说一句话，"
+    },
+    {
+      "quote_id": "ep12-q05",
+      "text": "先决定不服务谁，定位才成立。",
+      "segment_id": "ep12-s0126",
+      "start_ms": 1503526,
+      "score": 0.86,
+      "reason": "适合做片头金句",
+      "lead_in": "我常说一句话，"
+    },
+    {
+      "quote_id": "ep12-q06",
+      "text": "剪辑不是删掉废话，是删掉你自己。",
+      "segment_id": "ep12-s0184",
+      "start_ms": 2202632,
+      "score": 0.91,
+      "reason": "冲突感适中，适合做封面文案",
+      "lead_in": "总结成一句就是，"
+    }
+  ],
+  "sensitive_spans": [
+    {
+      "span_id": "ep12-sen01",
+      "label": "commercial_data",
+      "text": "社群业务的年流水是五百六十万元",
+      "segment_id": "ep12-s0035",
+      "char_start": 10,
+      "char_end": 25,
+      "start_ms": 381895,
+      "severity": "high",
+      "rationale": "包含未对外披露的经营数据，属于未公开商业信息，公开前需要书面授权或删除"
+    },
+    {
+      "span_id": "ep12-sen02",
+      "label": "others_info",
+      "text": "000-2244-8863",
+      "segment_id": "ep12-s0063",
+      "char_start": 11,
+      "char_end": 24,
+      "start_ms": 727506,
+      "severity": "high",
+      "rationale": "包含可定位到具体自然人的联系方式或证件号，属于他人个人信息，公开前必须脱敏"
+    },
+    {
+      "span_id": "ep12-sen03",
+      "label": "brand_unauthorized",
+      "text": "「青禾品牌顾问（虚构）」",
+      "segment_id": "ep12-s0089",
+      "char_start": 3,
+      "char_end": 15,
+      "start_ms": 1048447,
+      "severity": "medium",
+      "rationale": "引用第三方品牌标识做背书，未见书面授权，属于未授权品牌使用"
+    },
+    {
+      "span_id": "ep12-sen04",
+      "label": "commercial_data",
+      "text": "课程的退款率长期维持在十九个点",
+      "segment_id": "ep12-s0116",
+      "char_start": 8,
+      "char_end": 23,
+      "start_ms": 1380793,
+      "severity": "high",
+      "rationale": "包含未对外披露的经营数据，属于未公开商业信息，公开前需要书面授权或删除"
+    },
+    {
+      "span_id": "ep12-sen05",
+      "label": "others_info",
+      "text": "000-9966-3410",
+      "segment_id": "ep12-s0143",
+      "char_start": 18,
+      "char_end": 31,
+      "start_ms": 1710320,
+      "severity": "high",
+      "rationale": "包含可定位到具体自然人的联系方式或证件号，属于他人个人信息，公开前必须脱敏"
+    },
+    {
+      "span_id": "ep12-sen06",
+      "label": "brand_unauthorized",
+      "text": "「拾光科技（虚构）」",
+      "segment_id": "ep12-s0195",
+      "char_start": 9,
+      "char_end": 19,
+      "start_ms": 2330671,
+      "severity": "medium",
+      "rationale": "引用第三方品牌标识做背书，未见书面授权，属于未授权品牌使用"
+    }
+  ],
+  "clip_ranges": [
+    {
+      "clip_id": "ep12-clip01",
+      "start_ms": 391241,
+      "end_ms": 423740,
+      "duration_ms": 32499,
+      "segment_ids": [
+        "ep12-s0036",
+        "ep12-s0037",
+        "ep12-s0038",
+        "ep12-s0039"
+      ],
+      "purpose": "完整因果链，可直接做短预告"
+    },
+    {
+      "clip_id": "ep12-clip02",
+      "start_ms": 736590,
+      "end_ms": 783178,
+      "duration_ms": 46588,
+      "segment_ids": [
+        "ep12-s0064",
+        "ep12-s0065",
+        "ep12-s0066",
+        "ep12-s0067"
+      ],
+      "purpose": "方法论密度高，适合做图文卡片"
+    },
+    {
+      "clip_id": "ep12-clip03",
+      "start_ms": 1390108,
+      "end_ms": 1457329,
+      "duration_ms": 67221,
+      "segment_ids": [
+        "ep12-s0117",
+        "ep12-s0118",
+        "ep12-s0119",
+        "ep12-s0120",
+        "ep12-s0121",
+        "ep12-s0122"
+      ],
+      "purpose": "情绪转折明显，适合做片头钩子"
+    },
+    {
+      "clip_id": "ep12-clip04",
+      "start_ms": 1721080,
+      "end_ms": 1777526,
+      "duration_ms": 56446,
+      "segment_ids": [
+        "ep12-s0144",
+        "ep12-s0145",
+        "ep12-s0146",
+        "ep12-s0147",
+        "ep12-s0148"
+      ],
+      "purpose": "情绪转折明显，适合做片头钩子"
+    }
+  ]
+}

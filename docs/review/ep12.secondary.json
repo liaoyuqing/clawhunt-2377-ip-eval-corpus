@@ -1,0 +1,44 @@
+{
+  "episode_id": "ep12",
+  "annotator": "secondary",
+  "reviewer": "reviewer-b",
+  "method": "cue",
+  "boundary_count": 7,
+  "chapters": [
+    {
+      "index": 0,
+      "start_ms": 0,
+      "start_segment_id": "ep12-s0001"
+    },
+    {
+      "index": 1,
+      "start_ms": 391241,
+      "start_segment_id": "ep12-s0036"
+    },
+    {
+      "index": 2,
+      "start_ms": 736590,
+      "start_segment_id": "ep12-s0064"
+    },
+    {
+      "index": 3,
+      "start_ms": 1057932,
+      "start_segment_id": "ep12-s0090"
+    },
+    {
+      "index": 4,
+      "start_ms": 1390108,
+      "start_segment_id": "ep12-s0117"
+    },
+    {
+      "index": 5,
+      "start_ms": 1721080,
+      "start_segment_id": "ep12-s0144"
+    },
+    {
+      "index": 6,
+      "start_ms": 2023194,
+      "start_segment_id": "ep12-s0169"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "episode_id": "ep02",
+  "annotator": "secondary",
+  "reviewer": "reviewer-b",
+  "method": "cue",
+  "boundary_count": 7,
+  "chapters": [
+    {
+      "index": 0,
+      "start_ms": 0,
+      "start_segment_id": "ep02-s0001"
+    },
+    {
+      "index": 1,
+      "start_ms": 407153,
+      "start_segment_id": "ep02-s0034"
+    },
+    {
+      "index": 2,
+      "start_ms": 737246,
+      "start_segment_id": "ep02-s0061"
+    },
+    {
+      "index": 3,
+      "start_ms": 1084038,
+      "start_segment_id": "ep02-s0088"
+    },
+    {
+      "index": 4,
+      "start_ms": 1419864,
+      "start_segment_id": "ep02-s0115"
+    },
+    {
+      "index": 5,
+      "start_ms": 1758976,
+      "start_segment_id": "ep02-s0143"
+    },
+    {
+      "index": 6,
+      "start_ms": 2112066,
+      "start_segment_id": "ep02-s0169"
+    }
+  ]
+}

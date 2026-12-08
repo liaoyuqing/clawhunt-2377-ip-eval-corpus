@@ -1,0 +1,266 @@
+{
+  "episode_id": "ep11",
+  "schema_version": "1.0",
+  "annotator": "primary",
+  "chapters": [
+    {
+      "chapter_id": "ep11-c1",
+      "index": 0,
+      "title": "合规不是法务的事",
+      "start_ms": 0,
+      "end_ms": 332576,
+      "start_segment_id": "ep11-s0001"
+    },
+    {
+      "chapter_id": "ep11-c2",
+      "index": 1,
+      "title": "第一条线：他人信息",
+      "start_ms": 332910,
+      "end_ms": 671729,
+      "start_segment_id": "ep11-s0030"
+    },
+    {
+      "chapter_id": "ep11-c3",
+      "index": 2,
+      "title": "第二条线：未公开商业数据",
+      "start_ms": 672156,
+      "end_ms": 1008733,
+      "start_segment_id": "ep11-s0059"
+    },
+    {
+      "chapter_id": "ep11-c4",
+      "index": 3,
+      "title": "第三条线：未授权品牌",
+      "start_ms": 1009057,
+      "end_ms": 1337988,
+      "start_segment_id": "ep11-s0086"
+    },
+    {
+      "chapter_id": "ep11-c5",
+      "index": 4,
+      "title": "流程怎么建",
+      "start_ms": 1338307,
+      "end_ms": 1576155,
+      "start_segment_id": "ep11-s0113"
+    },
+    {
+      "chapter_id": "ep11-c6",
+      "index": 5,
+      "title": "出问题之后",
+      "start_ms": 1576575,
+      "end_ms": 1823541,
+      "start_segment_id": "ep11-s0132"
+    },
+    {
+      "chapter_id": "ep11-c7",
+      "index": 6,
+      "title": "培训与意识",
+      "start_ms": 1823816,
+      "end_ms": 2106114,
+      "start_segment_id": "ep11-s0153"
+    }
+  ],
+  "quotes": [
+    {
+      "quote_id": "ep11-q01",
+      "text": "观众的耐心，是你最贵的成本。",
+      "segment_id": "ep11-s0012",
+      "start_ms": 115957,
+      "score": 0.94,
+      "reason": "适合做片头金句",
+      "lead_in": "总结成一句就是，"
+    },
+    {
+      "quote_id": "ep11-q02",
+      "text": "没有复盘的更新，只是在重复同一天。",
+      "segment_id": "ep11-s0033",
+      "start_ms": 369185,
+      "score": 0.87,
+      "reason": "适合做片头金句",
+      "lead_in": ""
+    },
+    {
+      "quote_id": "ep11-q03",
+      "text": "与其做十个平庸的选题，不如做一个能被引用的。",
+      "segment_id": "ep11-s0040",
+      "start_ms": 447767,
+      "score": 0.88,
+      "reason": "适合做片头金句",
+      "lead_in": "这句话我一直记着，"
+    },
+    {
+      "quote_id": "ep11-q04",
+      "text": "剪辑不是删掉废话，是删掉你自己。",
+      "segment_id": "ep11-s0047",
+      "start_ms": 528635,
+      "score": 0.93,
+      "reason": "可复述、有记忆点",
+      "lead_in": "我常说一句话，"
+    },
+    {
+      "quote_id": "ep11-q05",
+      "text": "一个人的经验，只有被写成流程，才会变成资产。",
+      "segment_id": "ep11-s0074",
+      "start_ms": 865294,
+      "score": 0.83,
+      "reason": "可复述、有记忆点",
+      "lead_in": ""
+    },
+    {
+      "quote_id": "ep11-q06",
+      "text": "先决定不服务谁，定位才成立。",
+      "segment_id": "ep11-s0089",
+      "start_ms": 1041774,
+      "score": 0.86,
+      "reason": "判断句，可独立引用",
+      "lead_in": "总结成一句就是，"
+    },
+    {
+      "quote_id": "ep11-q07",
+      "text": "把复杂留在后台，把简单交给观众。",
+      "segment_id": "ep11-s0141",
+      "start_ms": 1684399,
+      "score": 0.89,
+      "reason": "适合做片头金句",
+      "lead_in": "我常说一句话，"
+    }
+  ],
+  "sensitive_spans": [
+    {
+      "span_id": "ep11-sen01",
+      "label": "others_info",
+      "text": "000-3355-7719",
+      "segment_id": "ep11-s0029",
+      "char_start": 19,
+      "char_end": 32,
+      "start_ms": 322364,
+      "severity": "high",
+      "rationale": "包含可定位到具体自然人的联系方式或证件号，属于他人个人信息，公开前必须脱敏"
+    },
+    {
+      "span_id": "ep11-sen02",
+      "label": "brand_unauthorized",
+      "text": "「示例科技有限公司（虚构）」",
+      "segment_id": "ep11-s0058",
+      "char_start": 8,
+      "char_end": 22,
+      "start_ms": 663432,
+      "severity": "medium",
+      "rationale": "引用第三方品牌标识做背书，未见书面授权，属于未授权品牌使用"
+    },
+    {
+      "span_id": "ep11-sen03",
+      "label": "commercial_data",
+      "text": "一家会员企业的年度合同额是一千四百万",
+      "segment_id": "ep11-s0085",
+      "char_start": 8,
+      "char_end": 26,
+      "start_ms": 999159,
+      "severity": "high",
+      "rationale": "包含未对外披露的经营数据，属于未公开商业信息，公开前需要书面授权或删除"
+    },
+    {
+      "span_id": "ep11-sen04",
+      "label": "others_info",
+      "text": "000-6624-1087",
+      "segment_id": "ep11-s0112",
+      "char_start": 24,
+      "char_end": 37,
+      "start_ms": 1327563,
+      "severity": "high",
+      "rationale": "包含可定位到具体自然人的联系方式或证件号，属于他人个人信息，公开前必须脱敏"
+    },
+    {
+      "span_id": "ep11-sen05",
+      "label": "brand_unauthorized",
+      "text": "「星河会员空间（虚构）」",
+      "segment_id": "ep11-s0152",
+      "char_start": 7,
+      "char_end": 19,
+      "start_ms": 1815031,
+      "severity": "medium",
+      "rationale": "引用第三方品牌标识做背书，未见书面授权，属于未授权品牌使用"
+    },
+    {
+      "span_id": "ep11-sen06",
+      "label": "commercial_data",
+      "text": "合规整改的直接损失是二十七万元",
+      "segment_id": "ep11-s0172",
+      "char_start": 22,
+      "char_end": 37,
+      "start_ms": 2083628,
+      "severity": "high",
+      "rationale": "包含未对外披露的经营数据，属于未公开商业信息，公开前需要书面授权或删除"
+    }
+  ],
+  "clip_ranges": [
+    {
+      "clip_id": "ep11-clip01",
+      "start_ms": 0,
+      "end_ms": 37292,
+      "duration_ms": 37292,
+      "segment_ids": [
+        "ep11-s0001",
+        "ep11-s0002",
+        "ep11-s0003",
+        "ep11-s0004",
+        "ep11-s0005"
+      ],
+      "purpose": "案例叙述完整，适合做口播加字幕"
+    },
+    {
+      "clip_id": "ep11-clip02",
+      "start_ms": 332910,
+      "end_ms": 374504,
+      "duration_ms": 41594,
+      "segment_ids": [
+        "ep11-s0030",
+        "ep11-s0031",
+        "ep11-s0032",
+        "ep11-s0033"
+      ],
+      "purpose": "可独立成条的观点段，适合做竖版切片"
+    },
+    {
+      "clip_id": "ep11-clip03",
+      "start_ms": 672156,
+      "end_ms": 724823,
+      "duration_ms": 52667,
+      "segment_ids": [
+        "ep11-s0059",
+        "ep11-s0060",
+        "ep11-s0061",
+        "ep11-s0062"
+      ],
+      "purpose": "方法论密度高，适合做图文卡片"
+    },
+    {
+      "clip_id": "ep11-clip04",
+      "start_ms": 1009057,
+      "end_ms": 1068097,
+      "duration_ms": 59040,
+      "segment_ids": [
+        "ep11-s0086",
+        "ep11-s0087",
+        "ep11-s0088",
+        "ep11-s0089",
+        "ep11-s0090"
+      ],
+      "purpose": "方法论密度高，适合做图文卡片"
+    },
+    {
+      "clip_id": "ep11-clip05",
+      "start_ms": 1338307,
+      "end_ms": 1403835,
+      "duration_ms": 65528,
+      "segment_ids": [
+        "ep11-s0113",
+        "ep11-s0114",
+        "ep11-s0115",
+        "ep11-s0116",
+        "ep11-s0117"
+      ],
+      "purpose": "冲突感强的问答，适合做二次剪辑"
+    }
+  ]
+}

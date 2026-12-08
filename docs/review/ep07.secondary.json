@@ -1,0 +1,44 @@
+{
+  "episode_id": "ep07",
+  "annotator": "secondary",
+  "reviewer": "reviewer-b",
+  "method": "cue",
+  "boundary_count": 7,
+  "chapters": [
+    {
+      "index": 0,
+      "start_ms": 0,
+      "start_segment_id": "ep07-s0001"
+    },
+    {
+      "index": 1,
+      "start_ms": 452121,
+      "start_segment_id": "ep07-s0035"
+    },
+    {
+      "index": 2,
+      "start_ms": 828740,
+      "start_segment_id": "ep07-s0063"
+    },
+    {
+      "index": 3,
+      "start_ms": 1186211,
+      "start_segment_id": "ep07-s0089"
+    },
+    {
+      "index": 4,
+      "start_ms": 1539744,
+      "start_segment_id": "ep07-s0115"
+    },
+    {
+      "index": 5,
+      "start_ms": 1880582,
+      "start_segment_id": "ep07-s0142"
+    },
+    {
+      "index": 6,
+      "start_ms": 2227232,
+      "start_segment_id": "ep07-s0168"
+    }
+  ]
+}

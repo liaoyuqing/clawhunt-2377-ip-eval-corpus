@@ -1,0 +1,1769 @@
+{
+  "episode_id": "ep11",
+  "episode_title": "内容合规：什么能说，什么不能说",
+  "format": "lecture",
+  "language": "zh-CN",
+  "sample_rate_hz": 16000,
+  "speakers": [
+    {
+      "speaker_id": "S1",
+      "name": "严可（虚构）",
+      "role": "lecturer",
+      "voice": "zh-CN-Huihui",
+      "rate": "0.96",
+      "pitch": "+0%"
+    },
+    {
+      "speaker_id": "S2",
+      "name": "林一舟（虚构）",
+      "role": "host",
+      "voice": "zh-CN-Kangkang",
+      "rate": "1.00",
+      "pitch": "+0%"
+    }
+  ],
+  "segments": [
+    {
+      "segment_id": "ep11-s0001",
+      "idx": 0,
+      "start_ms": 0,
+      "end_ms": 5106,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "这一期我们请到了一位老朋友，先请他自己介绍一句。",
+      "char_count": 24
+    },
+    {
+      "segment_id": "ep11-s0002",
+      "idx": 1,
+      "start_ms": 5424,
+      "end_ms": 10955,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "大家好，我是严可，今天不讲趋势，只讲可以带走的动作。",
+      "char_count": 26
+    },
+    {
+      "segment_id": "ep11-s0003",
+      "idx": 2,
+      "start_ms": 11360,
+      "end_ms": 17104,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "今天这场讲座，我们请严可老师用两个小时讲透一个方法论。",
+      "char_count": 27
+    },
+    {
+      "segment_id": "ep11-s0004",
+      "idx": 3,
+      "start_ms": 17504,
+      "end_ms": 25376,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "先问个具体的：「合规不是法务的事」，你第一步做什么？有没有一个反面的例子？",
+      "char_count": 37
+    },
+    {
+      "segment_id": "ep11-s0005",
+      "idx": 4,
+      "start_ms": 25803,
+      "end_ms": 37292,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "我先把结论放前面。合规不是法务的事，是每一个开口的人的事。真正的差别不在工具，而在你有没有把判断标准写下来。",
+      "char_count": 54
+    },
+    {
+      "segment_id": "ep11-s0006",
+      "idx": 5,
+      "start_ms": 37561,
+      "end_ms": 61816,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "去年有个很小的案例，特别典型。我们内部统计过，十二条内容里真正被反复引用的大概只有三条，剩下的都是一次性的。同样的动作换一个执行人，结果会差很多，所以人要选对。反过来说，那次之后我们把清单贴在墙上，谁都能看见进度，返工少了很多。",
+      "char_count": 114
+    },
+    {
+      "segment_id": "ep11-s0007",
+      "idx": 6,
+      "start_ms": 62122,
+      "end_ms": 68292,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "你说的这个取舍，很多人做不到。这套方法对团队规模有要求吗？",
+      "char_count": 29
+    },
+    {
+      "segment_id": "ep11-s0008",
+      "idx": 7,
+      "start_ms": 68686,
+      "end_ms": 79749,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "要看行业，内容密度高的行业可以更激进。说得再直白些，把选题通过率当成体检，每季度做一次，问题不会攒起来。",
+      "char_count": 52
+    },
+    {
+      "segment_id": "ep11-s0009",
+      "idx": 8,
+      "start_ms": 80179,
+      "end_ms": 89966,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "说白了，是把运气变成可重复的动作。换句话说，没有收尾动作的项目，等于没有结束，也就没有复盘。",
+      "char_count": 46
+    },
+    {
+      "segment_id": "ep11-s0010",
+      "idx": 9,
+      "start_ms": 90250,
+      "end_ms": 101526,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "从外面看「大部分事故不是故意的」很热闹，从里面看你看到的是什么？听众里有人已经在做素材库了，你给什么建议？",
+      "char_count": 53
+    },
+    {
+      "segment_id": "ep11-s0011",
+      "idx": 10,
+      "start_ms": 101942,
+      "end_ms": 115559,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "这里有个前提，前提不成立后面都白说。大部分事故不是故意的，是不知道边界在哪。补一句，这件事没有标准答案，但有明显更省时间的做法。",
+      "char_count": 64
+    },
+    {
+      "segment_id": "ep11-s0012",
+      "idx": 11,
+      "start_ms": 115957,
+      "end_ms": 120425,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "我常说一句话，观众的耐心，是你最贵的成本。",
+      "char_count": 21
+    },
+    {
+      "segment_id": "ep11-s0013",
+      "idx": 12,
+      "start_ms": 120731,
+      "end_ms": 140943,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "有一家公司照着做，结果很有意思。青禾品牌顾问（虚构）的团队只有两个人，这个月月初开始用固定模板做评论区运营，三周之后线索有效率翻了一倍，人没有增加。落到动作上，我的经验是，先做窄，再谈放大。",
+      "char_count": 95
+    },
+    {
+      "segment_id": "ep11-s0014",
+      "idx": 13,
+      "start_ms": 141258,
+      "end_ms": 148704,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "你刚才那句话我要单独剪出来。那如果换成一个刚起步的账号，这套还成立吗？",
+      "char_count": 35
+    },
+    {
+      "segment_id": "ep11-s0015",
+      "idx": 14,
+      "start_ms": 148964,
+      "end_ms": 158964,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "上个月刚推翻过一次，因为我发现数据在骗我。顺着这个逻辑，一次只改一个变量，是我给自己定的纪律。",
+      "char_count": 47
+    },
+    {
+      "segment_id": "ep11-s0016",
+      "idx": 15,
+      "start_ms": 159251,
+      "end_ms": 169038,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "我不太愿意把它叫方法论，它更像一条纪律。不过要承认，这件事的成本大头不在执行，而在反复确认。",
+      "char_count": 46
+    },
+    {
+      "segment_id": "ep11-s0017",
+      "idx": 16,
+      "start_ms": 169367,
+      "end_ms": 179154,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "你自己在做「我今天只讲三条线」的时候，有没有一条从不破例的规矩？那实际操作里最难的是哪一步？",
+      "char_count": 46
+    },
+    {
+      "segment_id": "ep11-s0018",
+      "idx": 17,
+      "start_ms": 179501,
+      "end_ms": 195032,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "我自己的经验是反过来的。我今天只讲三条线，讲完你们就能自查。这话不好听，但它救过我们两次。更常见的情况是，我建议先小范围跑一轮，再决定要不要铺开。",
+      "char_count": 73
+    },
+    {
+      "segment_id": "ep11-s0019",
+      "idx": 18,
+      "start_ms": 195396,
+      "end_ms": 211566,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "我说个真事。同一套复盘表，A 组按流程走，B 组凭感觉走，两周后两组的私信咨询量差了十五个点。这里面有个前提，这个案例我后来讲了很多次，因为它太朴素了。",
+      "char_count": 76
+    },
+    {
+      "segment_id": "ep11-s0020",
+      "idx": 19,
+      "start_ms": 211875,
+      "end_ms": 221662,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "等一下，三周就见效？有没有一种情况，你反而会建议对方不要做？如果团队里没有人愿意做这件事呢？",
+      "char_count": 46
+    },
+    {
+      "segment_id": "ep11-s0021",
+      "idx": 20,
+      "start_ms": 222015,
+      "end_ms": 232015,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "适用，但节奏要改，线下更依赖现场反应。我一直提醒团队，我建议每个季度重算一次边界，边界会漂移。",
+      "char_count": 47
+    },
+    {
+      "segment_id": "ep11-s0022",
+      "idx": 21,
+      "start_ms": 232373,
+      "end_ms": 240670,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "这里有个隐含前提：你得先有稳定的输入。说得具体一点，把它当成体检，而不是考试。",
+      "char_count": 39
+    },
+    {
+      "segment_id": "ep11-s0023",
+      "idx": 22,
+      "start_ms": 241058,
+      "end_ms": 250845,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "你能不能用一个真实的场景，说说「把结论和依据分开写」是怎么发生的？有没有一个更小的起步动作？",
+      "char_count": 46
+    },
+    {
+      "segment_id": "ep11-s0024",
+      "idx": 23,
+      "start_ms": 251142,
+      "end_ms": 267099,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "这件事我踩过两次坑，第二次才想清楚。把结论和依据分开写，能省掉一半的自我说服。不过要承认，换到木棉咨询（虚构）这种规模的团队，方法要更笨一点才跑得动。",
+      "char_count": 75
+    },
+    {
+      "segment_id": "ep11-s0025",
+      "idx": 24,
+      "start_ms": 267452,
+      "end_ms": 291494,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "我给你还原一下当时的过程。去年秋天我们做过一次回访，十五个观众里有五个说不出上一期讲了什么，这个结果挺打击人的。我们复盘的时候把这条写成了一句话：先做对，再做多。换句话说，我宁愿要一个粗糙但能跑通的版本，也不要一个完美的方案。",
+      "char_count": 113
+    },
+    {
+      "segment_id": "ep11-s0026",
+      "idx": 25,
+      "start_ms": 291864,
+      "end_ms": 302076,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "听起来像是把复杂问题做简单了。有没有一个明确的信号，说明该停了？我先把这句记下来，后面还会用到。",
+      "char_count": 48
+    },
+    {
+      "segment_id": "ep11-s0027",
+      "idx": 26,
+      "start_ms": 302432,
+      "end_ms": 313921,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "写成一句话就是：把判断标准写下来，然后守住它。换个角度看，真正的难点不在方法，在于你愿不愿意放弃一部分机会。",
+      "char_count": 54
+    },
+    {
+      "segment_id": "ep11-s0028",
+      "idx": 27,
+      "start_ms": 314329,
+      "end_ms": 321988,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "再补一句，这件事最难的是前三个月。补一句，方法不难，难的是每周都做一次。",
+      "char_count": 36
+    },
+    {
+      "segment_id": "ep11-s0029",
+      "idx": 28,
+      "start_ms": 322364,
+      "end_ms": 332576,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "我们做过一次嘉宾回访，表格里有一栏是 000-3355-7719，后来发现那张表被转发到了群里。",
+      "char_count": 48
+    },
+    {
+      "segment_id": "ep11-s0030",
+      "idx": 29,
+      "start_ms": 332910,
+      "end_ms": 338867,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "接下来是第二块，第一条线：他人信息，这块我想聊得细一点。",
+      "char_count": 28
+    },
+    {
+      "segment_id": "ep11-s0031",
+      "idx": 30,
+      "start_ms": 339248,
+      "end_ms": 350737,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "如果只给一条关于「他人信息包括姓名、联系方式、住址、证件号、健康状况」的建议，你会说什么？这件事有没有反例？",
+      "char_count": 54
+    },
+    {
+      "segment_id": "ep11-s0032",
+      "idx": 31,
+      "start_ms": 351000,
+      "end_ms": 368872,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "我试着用最笨的方式讲清楚。他人信息包括姓名、联系方式、住址、证件号、健康状况。这条规矩我们写在墙上，谁都不能破。说得再直白些，先做够四周的复盘表，比写三个月的规划有用。",
+      "char_count": 84
+    },
+    {
+      "segment_id": "ep11-s0033",
+      "idx": 32,
+      "start_ms": 369185,
+      "end_ms": 374504,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "总结成一句就是，没有复盘的更新，只是在重复同一天。",
+      "char_count": 25
+    },
+    {
+      "segment_id": "ep11-s0034",
+      "idx": 33,
+      "start_ms": 374774,
+      "end_ms": 391795,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "举一个具体例子。木棉咨询（虚构）做选题会的方式很笨：每条内容都留一份逐字稿，两个月后他们有了自己的语料库。换个角度看，这件事的难点不是开始，是第三周还愿意继续。",
+      "char_count": 80
+    },
+    {
+      "segment_id": "ep11-s0035",
+      "idx": 34,
+      "start_ms": 392078,
+      "end_ms": 399524,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "我插一句，这个做法在很多团队里是反着的。这条经验写成一句话，会是什么？",
+      "char_count": 35
+    },
+    {
+      "segment_id": "ep11-s0036",
+      "idx": 35,
+      "start_ms": 399943,
+      "end_ms": 409730,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "会，而且要求更高。因为起步阶段没有容错空间。落到动作上，先做减法，再谈优化，顺序错了会很贵。",
+      "char_count": 46
+    },
+    {
+      "segment_id": "ep11-s0037",
+      "idx": 36,
+      "start_ms": 409991,
+      "end_ms": 418927,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "这条经验我一般不外传，今天算破例。说得具体一点，团队越大，越需要把判断标准写在外面。",
+      "char_count": 42
+    },
+    {
+      "segment_id": "ep11-s0038",
+      "idx": 37,
+      "start_ms": 419298,
+      "end_ms": 431425,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "有不少刚起步的朋友卡在「只要对方没有明确同意」，你能给他们一个可执行的起点吗？这个结论是在多少次尝试之后才确认的？",
+      "char_count": 57
+    },
+    {
+      "segment_id": "ep11-s0039",
+      "idx": 38,
+      "start_ms": 431808,
+      "end_ms": 447339,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "我的做法比较土，但管用：只要对方没有明确同意，就不要在公开内容里出现。我一直提醒团队，如果把这件事交给新人，他能不能在一周内独立完成，是唯一标准。",
+      "char_count": 73
+    },
+    {
+      "segment_id": "ep11-s0040",
+      "idx": 39,
+      "start_ms": 447767,
+      "end_ms": 454149,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "总结成一句就是，与其做十个平庸的选题，不如做一个能被引用的。",
+      "char_count": 30
+    },
+    {
+      "segment_id": "ep11-s0041",
+      "idx": 40,
+      "start_ms": 454496,
+      "end_ms": 472793,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "拿我们自己的数据说话。今年上半年我帮海盐内容工坊（虚构）梳理过一遍访谈提纲，梳理完发现真正能复用的不到三成，剩下的都是重复劳动。任何流程，只要没人负责维护，三个月就会失效。",
+      "char_count": 86
+    },
+    {
+      "segment_id": "ep11-s0042",
+      "idx": 41,
+      "start_ms": 473198,
+      "end_ms": 482985,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "这个经验对刚起步的人可能不太友好。团队里如果有人不认同，你怎么处理？这跟很多人的直觉是反的。",
+      "char_count": 46
+    },
+    {
+      "segment_id": "ep11-s0043",
+      "idx": 42,
+      "start_ms": 483352,
+      "end_ms": 492075,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "有要求，最少要有一个能拍板的人。这里面有个前提，记录比记忆可靠，尤其在人多的时候。",
+      "char_count": 41
+    },
+    {
+      "segment_id": "ep11-s0044",
+      "idx": 43,
+      "start_ms": 492497,
+      "end_ms": 501645,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "还有一个副作用，很多人没提到。顺着这个逻辑，如果真要落地，我建议先从最小的那一格开始。",
+      "char_count": 43
+    },
+    {
+      "segment_id": "ep11-s0045",
+      "idx": 44,
+      "start_ms": 501973,
+      "end_ms": 511334,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "换个角度，如果预算和时间都只有一半，「打码不算脱敏」还值得做吗？这个说法会不会太理想了？",
+      "char_count": 44
+    },
+    {
+      "segment_id": "ep11-s0046",
+      "idx": 45,
+      "start_ms": 511696,
+      "end_ms": 528291,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "你要听真话还是听场面话？我说真话。打码不算脱敏，音频里的声音也能被识别。它解决的不是效率问题，是判断标准的问题。落到动作上，你把它写进流程图，它才有约束力。",
+      "char_count": 78
+    },
+    {
+      "segment_id": "ep11-s0047",
+      "idx": 46,
+      "start_ms": 528635,
+      "end_ms": 533741,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "总结成一句就是，剪辑不是删掉废话，是删掉你自己。",
+      "char_count": 24
+    },
+    {
+      "segment_id": "ep11-s0048",
+      "idx": 47,
+      "start_ms": 534133,
+      "end_ms": 555622,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "说个不太好意思讲的细节。我拿同一个选题写了三版：一版讲道理，一版讲故事，一版只给清单，最后传播最好的是最不像内容的那版。这中间的差别，外人一般看不出来。更常见的情况是，这里的因果很清楚：先减少，再变好。",
+      "char_count": 101
+    },
+    {
+      "segment_id": "ep11-s0049",
+      "idx": 48,
+      "start_ms": 556009,
+      "end_ms": 564945,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "这个细节很有价值。你自己最近一次推翻这个判断是什么时候？这套东西在选题会上怎么落地？",
+      "char_count": 42
+    },
+    {
+      "segment_id": "ep11-s0050",
+      "idx": 49,
+      "start_ms": 565235,
+      "end_ms": 574171,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "先砍掉看起来最漂亮的那一块，它通常最贵。反过来说，先定义什么叫完成，再讨论怎么完成。",
+      "char_count": 42
+    },
+    {
+      "segment_id": "ep11-s0051",
+      "idx": 50,
+      "start_ms": 574596,
+      "end_ms": 583319,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "这套东西听着简单，写下来只有半页纸。补一句，这也是我判断一个方法值不值得学的标准。",
+      "char_count": 41
+    },
+    {
+      "segment_id": "ep11-s0052",
+      "idx": 51,
+      "start_ms": 583590,
+      "end_ms": 593590,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "很多同行问我「没有收尾动作的项目」到底该怎么下手，你的答案是什么？估计很多人听到这里会不服气。",
+      "char_count": 47
+    },
+    {
+      "segment_id": "ep11-s0053",
+      "idx": 52,
+      "start_ms": 594018,
+      "end_ms": 612528,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "如果要落到操作层面，我拆成三件事。没有收尾动作的项目，等于没有结束，也就没有复盘。把它当成一道筛子，能筛掉八成无效动作。换个角度看，小样本先跑通，再谈规模化，这个顺序不能反。",
+      "char_count": 87
+    },
+    {
+      "segment_id": "ep11-s0054",
+      "idx": 53,
+      "start_ms": 612951,
+      "end_ms": 631461,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "这个坑我们替别人踩过。我把十二期的评论区翻了一遍，出现频率最高的问题只有四个，我们却一直在回答别的。数据不难看，难的是承认之前白做了。它说明一件事：看起来慢的路，往往是快的。",
+      "char_count": 87
+    },
+    {
+      "segment_id": "ep11-s0055",
+      "idx": 54,
+      "start_ms": 631750,
+      "end_ms": 643026,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "这个判断我认同，但执行起来会很痛。换个场景，比如线下活动，还适用吗？这中间的判断标准，能不能给个更具体的？",
+      "char_count": 53
+    },
+    {
+      "segment_id": "ep11-s0056",
+      "idx": 55,
+      "start_ms": 643450,
+      "end_ms": 652811,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "把剪辑规范缩小到一页纸，小到没人好意思拒绝。换句话说，做与不做，差别会在三个月后显出来。",
+      "char_count": 44
+    },
+    {
+      "segment_id": "ep11-s0057",
+      "idx": 56,
+      "start_ms": 653098,
+      "end_ms": 663098,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "我们后来把它写进了新人手册的第一页。说得再直白些，所有看起来很难的事，拆开之后都是琐碎的动作。",
+      "char_count": 47
+    },
+    {
+      "segment_id": "ep11-s0058",
+      "idx": 57,
+      "start_ms": 663432,
+      "end_ms": 671729,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "他们的海报上写着「示例科技有限公司（虚构）」联合出品，我确认过，对方并不知情。",
+      "char_count": 39
+    },
+    {
+      "segment_id": "ep11-s0059",
+      "idx": 58,
+      "start_ms": 672156,
+      "end_ms": 677262,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "第二个小时留给第三块：第二条线：未公开商业数据。",
+      "char_count": 24
+    },
+    {
+      "segment_id": "ep11-s0060",
+      "idx": 59,
+      "start_ms": 677609,
+      "end_ms": 686970,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "我们先从「未公开的营收、合同额、融资条款」说起，这块你踩过什么坑？这个说法会不会太绝对？",
+      "char_count": 44
+    },
+    {
+      "segment_id": "ep11-s0061",
+      "idx": 60,
+      "start_ms": 687393,
+      "end_ms": 703563,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "这个问题我想了很久，后来想明白了。未公开的营收、合同额、融资条款，默认都不能说。说得具体一点，我更愿意把它看成一个可以反复校准的动作，而不是一次性判断。",
+      "char_count": 76
+    },
+    {
+      "segment_id": "ep11-s0062",
+      "idx": 61,
+      "start_ms": 703972,
+      "end_ms": 724823,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "有个对照组，差别特别明显。去年年底我们试过把剪辑规范全部外包，结果返工率超过五成，最后又收回来了。我不建议照抄，但结构可以借。不过要承认，我把每一次失败都记成一行，半年后回看，重复的原因超过一半。",
+      "char_count": 98
+    },
+    {
+      "segment_id": "ep11-s0063",
+      "idx": 62,
+      "start_ms": 725104,
+      "end_ms": 732976,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "这里我想替听众追问一句。你怎么判断这件事已经做到了位？那这个动作谁来负责？",
+      "char_count": 37
+    },
+    {
+      "segment_id": "ep11-s0064",
+      "idx": 63,
+      "start_ms": 733321,
+      "end_ms": 744597,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "对起步的人来说，先做能被验证的小事，比做大计划有用。这里面有个前提，最容易犯的错，是把所有变量放在一起改。",
+      "char_count": 53
+    },
+    {
+      "segment_id": "ep11-s0065",
+      "idx": 64,
+      "start_ms": 745027,
+      "end_ms": 754814,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "我顺便说个反例，免得大家只看到成功的那面。反过来说，先问清楚不做什么，剩下的选择会容易很多。",
+      "char_count": 46
+    },
+    {
+      "segment_id": "ep11-s0066",
+      "idx": 65,
+      "start_ms": 755217,
+      "end_ms": 765642,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "我先把我的偏见摆出来：我认为「内部材料上的数字」被高估了，你同意吗？你自己踩过最贵的一次坑是什么？",
+      "char_count": 49
+    },
+    {
+      "segment_id": "ep11-s0067",
+      "idx": 66,
+      "start_ms": 765969,
+      "end_ms": 780649,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "说实话，我在这上面交过学费。内部材料上的数字，只要没对外披露，就属于这一类。顺着这个逻辑，我们复盘的时候发现，问题从来不在执行，而在定义。",
+      "char_count": 69
+    },
+    {
+      "segment_id": "ep11-s0068",
+      "idx": 67,
+      "start_ms": 780962,
+      "end_ms": 805855,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "我拿两个账号做过对比。这个月月初我们停更了三周，专门去补访谈提纲，回来之后直播间的平均在线比停更前高了十个点。说到底，还是有没有人真的对结果负责。我一直提醒团队，我们内部试过一次，把内容复用比拆成两段，第一段的完成时间从两周压到四天。",
+      "char_count": 117
+    },
+    {
+      "segment_id": "ep11-s0069",
+      "idx": 68,
+      "start_ms": 806276,
+      "end_ms": 814573,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "我记一下，这条可以做成模板。你怎么避免它变成形式主义？听起来像是一个取舍问题。",
+      "char_count": 39
+    },
+    {
+      "segment_id": "ep11-s0070",
+      "idx": 69,
+      "start_ms": 814918,
+      "end_ms": 828109,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "有一个信号：当复盘会开始重复上一周的话，就该停了。更常见的情况是，如果一件事需要三个以上的人对齐才能启动，它大概率启动不了。",
+      "char_count": 62
+    },
+    {
+      "segment_id": "ep11-s0071",
+      "idx": 70,
+      "start_ms": 828534,
+      "end_ms": 837895,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "这套东西听着简单，写下来只有半页纸。补一句，与其问怎么做得更好，不如先问这件事该不该做。",
+      "char_count": 44
+    },
+    {
+      "segment_id": "ep11-s0072",
+      "idx": 71,
+      "start_ms": 838193,
+      "end_ms": 847129,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "我一直觉得「转述也不行」是最容易被讲虚的一环，你怎么看？先记下来，这句我要剪进预告。",
+      "char_count": 42
+    },
+    {
+      "segment_id": "ep11-s0073",
+      "idx": 72,
+      "start_ms": 847445,
+      "end_ms": 864891,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "先给一个不那么好听的判断。转述也不行，改一个数字还是同一个信息。它需要有人对结果负责，否则一定会滑坡。说得再直白些，判断它有没有用，就看三个月后它还躺在流程里没有。",
+      "char_count": 82
+    },
+    {
+      "segment_id": "ep11-s0074",
+      "idx": 73,
+      "start_ms": 865294,
+      "end_ms": 871676,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "总结成一句就是，一个人的经验，只有被写成流程，才会变成资产。",
+      "char_count": 30
+    },
+    {
+      "segment_id": "ep11-s0075",
+      "idx": 74,
+      "start_ms": 871986,
+      "end_ms": 895603,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "拿我们自己的数据说话。拾光科技（虚构）一开始把选题会交给一个人做，六个月后那个人一走，整个流程就断了，这件事我印象很深。这件事之后，我们内部改了一条规矩。更常见的情况是，我不太信方法论，除非它能在这个月月初之内落成一张表。",
+      "char_count": 111
+    },
+    {
+      "segment_id": "ep11-s0076",
+      "idx": 75,
+      "start_ms": 895970,
+      "end_ms": 904480,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "这个数字比我预期的高。如果预算砍掉一半，你先砍哪一块？这是不是意味着要先做减法？",
+      "char_count": 40
+    },
+    {
+      "segment_id": "ep11-s0077",
+      "idx": 76,
+      "start_ms": 904766,
+      "end_ms": 916468,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "最好的办法是让它有成本：不填就不给资源。换句话说，场景不同，答案不同，所以我更愿意给你判断的方法，而不是答案。",
+      "char_count": 55
+    },
+    {
+      "segment_id": "ep11-s0078",
+      "idx": 77,
+      "start_ms": 916830,
+      "end_ms": 927042,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "这里有个隐含前提：你得先有稳定的输入。不过要承认，把周更稳定性拆到最小单元，是我见过最稳的做法。",
+      "char_count": 48
+    },
+    {
+      "segment_id": "ep11-s0079",
+      "idx": 78,
+      "start_ms": 927422,
+      "end_ms": 937634,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "我们后台收到最多的问题就是「把选题通过率拆到最小单元」，今天正好请你拆一拆。能说得再具体一点吗？",
+      "char_count": 48
+    },
+    {
+      "segment_id": "ep11-s0080",
+      "idx": 79,
+      "start_ms": 938017,
+      "end_ms": 954612,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "我常跟团队说一句话，放在这儿正合适。把选题通过率拆到最小单元，是我见过最稳的做法。它不是一个技巧，是一个取舍。真正拉开差距的，是有人愿意做那些不出彩的收尾。",
+      "char_count": 78
+    },
+    {
+      "segment_id": "ep11-s0081",
+      "idx": 80,
+      "start_ms": 954917,
+      "end_ms": 973002,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "说个不太好意思讲的细节。南屿产业园（虚构）的复盘会一开始没人愿意讲失败，后来改成先讲一个失败动作，会议才真正有用。顺着这个逻辑，你注意，涨的不是流量，是留下来的那部分人。",
+      "char_count": 85
+    },
+    {
+      "segment_id": "ep11-s0082",
+      "idx": 81,
+      "start_ms": 973268,
+      "end_ms": 979012,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "有意思，这个角度我没想过。这套方法对团队规模有要求吗？",
+      "char_count": 27
+    },
+    {
+      "segment_id": "ep11-s0083",
+      "idx": 82,
+      "start_ms": 979323,
+      "end_ms": 990174,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "先让对方做一次，做完再谈认同，顺序不能反。说得具体一点，判断标准写不出来，说明这件事还没被真正想清楚。",
+      "char_count": 51
+    },
+    {
+      "segment_id": "ep11-s0084",
+      "idx": 83,
+      "start_ms": 990501,
+      "end_ms": 998798,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "我顺便说个反例，免得大家只看到成功的那面。换个角度看，边界清楚，效率才有意义。",
+      "char_count": 39
+    },
+    {
+      "segment_id": "ep11-s0085",
+      "idx": 84,
+      "start_ms": 999159,
+      "end_ms": 1008733,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "他跟我提过一句，一家会员企业的年度合同额是一千四百万，说完又让我别外传，所以我只说这么多。",
+      "char_count": 45
+    },
+    {
+      "segment_id": "ep11-s0086",
+      "idx": 85,
+      "start_ms": 1009057,
+      "end_ms": 1014163,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "好，收一下，进入第四部分，第三条线：未授权品牌。",
+      "char_count": 24
+    },
+    {
+      "segment_id": "ep11-s0087",
+      "idx": 86,
+      "start_ms": 1014489,
+      "end_ms": 1025552,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "聊到「用别人的商标做背书」，我见过两种完全相反的做法，你站哪边？如果预算只有原来的三分之一，你会怎么砍？",
+      "char_count": 52
+    },
+    {
+      "segment_id": "ep11-s0088",
+      "idx": 87,
+      "start_ms": 1025878,
+      "end_ms": 1041409,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "我不太相信方法论，我只相信被验证过的动作。用别人的商标做背书，必须有书面授权。我一直提醒团队，大部分团队卡在这里，是因为不愿意承认前面那一步没做。",
+      "char_count": 73
+    },
+    {
+      "segment_id": "ep11-s0089",
+      "idx": 88,
+      "start_ms": 1041774,
+      "end_ms": 1044752,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "先决定不服务谁，定位才成立。",
+      "char_count": 14
+    },
+    {
+      "segment_id": "ep11-s0090",
+      "idx": 89,
+      "start_ms": 1045119,
+      "end_ms": 1068097,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "去年有个很小的案例，特别典型。有一次我们把同一条内容投了三个渠道，线索有效率差了将近四倍，原因只是标题里的主语不同。这件事之后，我们内部改了一条规矩。这里面有个前提，我见过最有效的做法是每周固定半小时复盘，不做别的。",
+      "char_count": 108
+    },
+    {
+      "segment_id": "ep11-s0091",
+      "idx": 90,
+      "start_ms": 1068434,
+      "end_ms": 1074604,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "这里我想替听众追问一句。有没有一个明确的信号，说明该停了？",
+      "char_count": 29
+    },
+    {
+      "segment_id": "ep11-s0092",
+      "idx": 91,
+      "start_ms": 1074974,
+      "end_ms": 1085399,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "成立，但要砍掉一半。必须有书面授权。落到动作上，做内容这件事，最难的不是产出，是持续产出还不走形。",
+      "char_count": 49
+    },
+    {
+      "segment_id": "ep11-s0093",
+      "idx": 92,
+      "start_ms": 1085706,
+      "end_ms": 1094642,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "如果真要落地，我建议先从最小的那一格开始。落到动作上，我会把这条写进给团队的清单里。",
+      "char_count": 42
+    },
+    {
+      "segment_id": "ep11-s0094",
+      "idx": 93,
+      "start_ms": 1095065,
+      "end_ms": 1106554,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "如果今天重新来一遍，「联合出品、官方推荐这类表述」你会怎么改？听起来有点反常识。换个行业，这套东西还成立吗？",
+      "char_count": 54
+    },
+    {
+      "segment_id": "ep11-s0095",
+      "idx": 94,
+      "start_ms": 1106911,
+      "end_ms": 1122017,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "我先把结论放前面。联合出品、官方推荐这类表述，风险最高。这句话听起来简单，做起来要花时间。反过来说，能复述的流程才叫流程，剩下的都是个人手艺。",
+      "char_count": 71
+    },
+    {
+      "segment_id": "ep11-s0096",
+      "idx": 95,
+      "start_ms": 1122425,
+      "end_ms": 1148595,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "有个对照组，差别特别明显。这个月月初有个客户拿着十五条素材来找我，我们最后只留下四条，其余全部重做，周更稳定性反而更好。所以问题不在能力，在有没有把动作固定下来。反过来说，同样的方法换到海盐内容工坊（虚构）的团队里，第一周就卡在没人愿意认领收尾。",
+      "char_count": 123
+    },
+    {
+      "segment_id": "ep11-s0097",
+      "idx": 96,
+      "start_ms": 1148999,
+      "end_ms": 1157722,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "这个判断我认同，但执行起来会很痛。你怎么判断这件事已经做到了位？这个点我想追一下。",
+      "char_count": 41
+    },
+    {
+      "segment_id": "ep11-s0098",
+      "idx": 97,
+      "start_ms": 1158130,
+      "end_ms": 1169619,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "看两个信号：一是重复问题变少，二是新人上手变快。换个角度看，没有收尾动作的项目，等于没有结束，也就没有复盘。",
+      "char_count": 54
+    },
+    {
+      "segment_id": "ep11-s0099",
+      "idx": 98,
+      "start_ms": 1169941,
+      "end_ms": 1178026,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "我们后来把它写进了新人手册的第一页。这里面有个前提，这算是今天最实用的一条。",
+      "char_count": 38
+    },
+    {
+      "segment_id": "ep11-s0100",
+      "idx": 99,
+      "start_ms": 1178448,
+      "end_ms": 1192065,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "你自己在做「授权到期之后」的时候，有没有一条从不破例的规矩？这条经验换到别的行业还成立吗？你平时是怎么判断这件事做到位了没有的？",
+      "char_count": 64
+    },
+    {
+      "segment_id": "ep11-s0101",
+      "idx": 100,
+      "start_ms": 1192414,
+      "end_ms": 1207307,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "说实话，我在这上面交过学费。授权到期之后，历史内容也要处理。有人说这太保守，我觉得保守才活得久。这件事我交了两年学费，才明白慢一点反而更快。",
+      "char_count": 70
+    },
+    {
+      "segment_id": "ep11-s0102",
+      "idx": 101,
+      "start_ms": 1207737,
+      "end_ms": 1230290,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "举一个具体例子。远山文化传媒（虚构）把剪辑规范做成了表格，新来的人照着填就行，上手时间从三周缩到三天。同样的动作换一个执行人，结果会差很多，所以人要选对。更常见的情况是，把结论和依据分开写，能省掉一半的自我说服。",
+      "char_count": 106
+    },
+    {
+      "segment_id": "ep11-s0103",
+      "idx": 102,
+      "start_ms": 1230652,
+      "end_ms": 1237247,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "你刚才那句话我要单独剪出来。换个场景，比如线下活动，还适用吗？",
+      "char_count": 31
+    },
+    {
+      "segment_id": "ep11-s0104",
+      "idx": 103,
+      "start_ms": 1237601,
+      "end_ms": 1247388,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "有要求，最少要有一个能拍板的人。说得具体一点，我一般会先写一张纸，写不满一页，说明还没想透。",
+      "char_count": 46
+    },
+    {
+      "segment_id": "ep11-s0105",
+      "idx": 104,
+      "start_ms": 1247793,
+      "end_ms": 1257580,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "还有一个副作用，很多人没提到。我一直提醒团队，如果一件事需要反复对齐，说明标准还没写成文字。",
+      "char_count": 46
+    },
+    {
+      "segment_id": "ep11-s0106",
+      "idx": 105,
+      "start_ms": 1257958,
+      "end_ms": 1266894,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "在「把报名转化率当成体检」这件事上，你觉得大部分人的误区在哪？这个判断有数据支撑吗？",
+      "char_count": 42
+    },
+    {
+      "segment_id": "ep11-s0107",
+      "idx": 106,
+      "start_ms": 1267303,
+      "end_ms": 1285600,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "我们内部吵过很多次，最后落下来是这样。把报名转化率当成体检，每季度做一次，问题不会攒起来。真正的难点不在方法，在于你愿不愿意放弃一部分机会。这中间的差别，外人一般看不出来。",
+      "char_count": 86
+    },
+    {
+      "segment_id": "ep11-s0108",
+      "idx": 107,
+      "start_ms": 1285943,
+      "end_ms": 1300411,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "我拿两个账号做过对比。我们统计过发布时间，同一批内容换到另一个时段，完播率会有十五左右的波动。顺着这个逻辑，它不是一个技巧，是一个取舍。",
+      "char_count": 68
+    },
+    {
+      "segment_id": "ep11-s0109",
+      "idx": 108,
+      "start_ms": 1300783,
+      "end_ms": 1308017,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "我记一下，这条可以做成模板。有没有一种情况，你反而会建议对方不要做？",
+      "char_count": 34
+    },
+    {
+      "segment_id": "ep11-s0110",
+      "idx": 109,
+      "start_ms": 1308338,
+      "end_ms": 1318763,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "有一个信号：当复盘会开始重复上一周的话，就该停了。不过要承认，这一步做完，后面很多争论会自动消失。",
+      "char_count": 49
+    },
+    {
+      "segment_id": "ep11-s0111",
+      "idx": 110,
+      "start_ms": 1319125,
+      "end_ms": 1327210,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "我不太愿意把它叫方法论，它更像一条纪律。说得再直白些，先求可重复，再求好看。",
+      "char_count": 38
+    },
+    {
+      "segment_id": "ep11-s0112",
+      "idx": 111,
+      "start_ms": 1327563,
+      "end_ms": 1337988,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "上周有位做供应链的朋友来现场，他名片上的号码是 000-6624-1087，我念出来其实不太合适。",
+      "char_count": 49
+    },
+    {
+      "segment_id": "ep11-s0113",
+      "idx": 112,
+      "start_ms": 1338307,
+      "end_ms": 1342349,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "时间关系，我们进第五部分，流程怎么建。",
+      "char_count": 19
+    },
+    {
+      "segment_id": "ep11-s0114",
+      "idx": 113,
+      "start_ms": 1342714,
+      "end_ms": 1350799,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "把话头拉到「所有对外内容上线前走一张检查表」，你在这个环节上有没有具体做法？",
+      "char_count": 38
+    },
+    {
+      "segment_id": "ep11-s0115",
+      "idx": 114,
+      "start_ms": 1351193,
+      "end_ms": 1370129,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "这个问题我想了很久，后来想明白了。所有对外内容上线前走一张检查表，不超过十项。做与不做，差别会在三个月后显出来。我一直提醒团队，任何方法只要不能落成一个具体动作，就先别写进流程。",
+      "char_count": 89
+    },
+    {
+      "segment_id": "ep11-s0116",
+      "idx": 115,
+      "start_ms": 1370466,
+      "end_ms": 1393019,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "有一家公司照着做，结果很有意思。上一个季度有个账号把素材库从每周十七条压到每周三条，粉丝没掉，私信咨询量涨了。它说明一件事：看起来慢的路，往往是快的。换句话说，那次改完之后，同样的工作量，人均产出大概提升了三成。",
+      "char_count": 106
+    },
+    {
+      "segment_id": "ep11-s0117",
+      "idx": 116,
+      "start_ms": 1393410,
+      "end_ms": 1403835,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "听起来像是把复杂问题做简单了。团队里如果有人不认同，你怎么处理？那之前的做法，问题到底出在哪一步？",
+      "char_count": 49
+    },
+    {
+      "segment_id": "ep11-s0118",
+      "idx": 117,
+      "start_ms": 1404232,
+      "end_ms": 1412955,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "成立，但要砍掉一半。不超过十项。不过要承认，它需要有人对结果负责，否则一定会滑坡。",
+      "char_count": 41
+    },
+    {
+      "segment_id": "ep11-s0119",
+      "idx": 118,
+      "start_ms": 1413274,
+      "end_ms": 1421997,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "再补一句，这件事最难的是前三个月。反过来说，能落到一个人的具体动作上，才算讲清楚。",
+      "char_count": 41
+    },
+    {
+      "segment_id": "ep11-s0120",
+      "idx": 119,
+      "start_ms": 1422311,
+      "end_ms": 1427842,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "如果今天重新来一遍，「检查表要有人签字」你会怎么改？",
+      "char_count": 26
+    },
+    {
+      "segment_id": "ep11-s0121",
+      "idx": 120,
+      "start_ms": 1428119,
+      "end_ms": 1440884,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "如果要落到操作层面，我拆成三件事。检查表要有人签字，签字的人要承担后果。补一句，我建议先小范围跑一轮，再决定要不要铺开。",
+      "char_count": 60
+    },
+    {
+      "segment_id": "ep11-s0122",
+      "idx": 121,
+      "start_ms": 1441295,
+      "end_ms": 1467465,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "我说个真事。去年年底我们在木棉咨询（虚构）做了一轮小范围试点，复访率在六周里涨了大约三十个点，动作其实只有一个：把开头换成一句具体的问题。说到底，还是有没有人真的对结果负责。换句话说，还有一次更极端，我们停掉了所有新项目，只修流程，两个月才恢复。",
+      "char_count": 123
+    },
+    {
+      "segment_id": "ep11-s0123",
+      "idx": 122,
+      "start_ms": 1467876,
+      "end_ms": 1472982,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "这个细节很有价值。这条经验写成一句话，会是什么？",
+      "char_count": 24
+    },
+    {
+      "segment_id": "ep11-s0124",
+      "idx": 123,
+      "start_ms": 1473318,
+      "end_ms": 1485658,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "上个月刚推翻过一次，因为我发现数据在骗我。顺着这个逻辑，我后来学会的是，把结论和依据分开写，混在一起就容易自我说服。",
+      "char_count": 58
+    },
+    {
+      "segment_id": "ep11-s0125",
+      "idx": 124,
+      "start_ms": 1486010,
+      "end_ms": 1494733,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "说白了，是把运气变成可重复的动作。落到动作上，慢一点没关系，别在同一个地方摔两次。",
+      "char_count": 41
+    },
+    {
+      "segment_id": "ep11-s0126",
+      "idx": 125,
+      "start_ms": 1495005,
+      "end_ms": 1506281,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "如果只给一条关于「我们要求敏感内容在脚本阶段就标出来」的建议，你会说什么？如果只能保留一个环节，你留哪个？",
+      "char_count": 53
+    },
+    {
+      "segment_id": "ep11-s0127",
+      "idx": 126,
+      "start_ms": 1506589,
+      "end_ms": 1523610,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "我不太相信方法论，我只相信被验证过的动作。我们要求敏感内容在脚本阶段就标出来。这话不好听，但它救过我们两次。说得再直白些，我更看重可重复性，一次性爆发没有意义。",
+      "char_count": 80
+    },
+    {
+      "segment_id": "ep11-s0128",
+      "idx": 127,
+      "start_ms": 1524033,
+      "end_ms": 1545096,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "这个坑我们替别人踩过。我们做过一次盲测：同一段内容，四个人分别写开场，读者选出来的和团队自己选的完全不是同一条。我不建议照抄，但结构可以借。说得具体一点，这件事我们验证了三轮，第三轮才把边界划清楚。",
+      "char_count": 99
+    },
+    {
+      "segment_id": "ep11-s0129",
+      "idx": 128,
+      "start_ms": 1545360,
+      "end_ms": 1556636,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "有意思，这个角度我没想过。你自己最近一次推翻这个判断是什么时候？那如果换成一个刚起步的账号，这套还成立吗？",
+      "char_count": 53
+    },
+    {
+      "segment_id": "ep11-s0130",
+      "idx": 129,
+      "start_ms": 1557019,
+      "end_ms": 1567019,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "把封面规范缩小到一页纸，小到没人好意思拒绝。这里面有个前提，记录比记忆可靠，尤其在人多的时候。",
+      "char_count": 47
+    },
+    {
+      "segment_id": "ep11-s0131",
+      "idx": 130,
+      "start_ms": 1567432,
+      "end_ms": 1576155,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "这条经验我一般不外传，今天算破例。更常见的情况是，这句话我建议你抄下来贴在工位上。",
+      "char_count": 41
+    },
+    {
+      "segment_id": "ep11-s0132",
+      "idx": 131,
+      "start_ms": 1576575,
+      "end_ms": 1580404,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "我们往下走，第六个话题：出问题之后。",
+      "char_count": 18
+    },
+    {
+      "segment_id": "ep11-s0133",
+      "idx": 132,
+      "start_ms": 1580819,
+      "end_ms": 1586138,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "我们先从「发现问题先下架」说起，这块你踩过什么坑？",
+      "char_count": 25
+    },
+    {
+      "segment_id": "ep11-s0134",
+      "idx": 133,
+      "start_ms": 1586526,
+      "end_ms": 1600355,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "你要听真话还是听场面话？我说真话。发现问题先下架，再评估，不要先解释。说得再直白些，如果一件事需要反复对齐，说明标准还没写成文字。",
+      "char_count": 65
+    },
+    {
+      "segment_id": "ep11-s0135",
+      "idx": 134,
+      "start_ms": 1600776,
+      "end_ms": 1624393,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "我给你还原一下当时的过程。有个朋友在北辰商务空间（虚构）负责口播稿，他坚持每周记一页纸，三个月后那页纸成了团队最值钱的资料。这个案例我后来讲了很多次，因为它太朴素了。我们把标准写成清单之后，新人上手的时间从一个月变成一周。",
+      "char_count": 111
+    },
+    {
+      "segment_id": "ep11-s0136",
+      "idx": 135,
+      "start_ms": 1624803,
+      "end_ms": 1632037,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "我插一句，这个做法在很多团队里是反着的。这套方法对团队规模有要求吗？",
+      "char_count": 34
+    },
+    {
+      "segment_id": "ep11-s0137",
+      "idx": 136,
+      "start_ms": 1632334,
+      "end_ms": 1642121,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "会，而且要求更高。因为起步阶段没有容错空间。落到动作上，先把边界划清楚，效率才有讨论的价值。",
+      "char_count": 46
+    },
+    {
+      "segment_id": "ep11-s0138",
+      "idx": 137,
+      "start_ms": 1642500,
+      "end_ms": 1650797,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "这里有个隐含前提：你得先有稳定的输入。补一句，做完这一步，剩下的就是时间问题。",
+      "char_count": 39
+    },
+    {
+      "segment_id": "ep11-s0139",
+      "idx": 138,
+      "start_ms": 1651217,
+      "end_ms": 1664621,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "聊到「保留处理记录」，我见过两种完全相反的做法，你站哪边？你能不能给一个数字？那直播间的平均在线在这套做法里，到底起什么作用？",
+      "char_count": 63
+    },
+    {
+      "segment_id": "ep11-s0140",
+      "idx": 139,
+      "start_ms": 1665051,
+      "end_ms": 1683987,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "这里有个前提，前提不成立后面都白说。保留处理记录，这在后续沟通里很重要。有人说这太保守，我觉得保守才活得久。换个角度看，这里面最容易被忽略的是收尾动作，收尾没人做，下次还得重来。",
+      "char_count": 89
+    },
+    {
+      "segment_id": "ep11-s0141",
+      "idx": 140,
+      "start_ms": 1684399,
+      "end_ms": 1689505,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "总结成一句就是，把复杂留在后台，把简单交给观众。",
+      "char_count": 24
+    },
+    {
+      "segment_id": "ep11-s0142",
+      "idx": 141,
+      "start_ms": 1689854,
+      "end_ms": 1711981,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "说个不太好意思讲的细节。我们统计过发布时间，同一批内容换到另一个时段，报名转化率会有三十左右的波动。你注意，涨的不是流量，是留下来的那部分人。更常见的情况是，反过来，凡是没写标准的环节，出问题几乎是时间问题。",
+      "char_count": 104
+    },
+    {
+      "segment_id": "ep11-s0143",
+      "idx": 142,
+      "start_ms": 1712382,
+      "end_ms": 1721318,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "你说的这个取舍，很多人做不到。如果预算砍掉一半，你先砍哪一块？这个顺序能不能倒过来？",
+      "char_count": 42
+    },
+    {
+      "segment_id": "ep11-s0144",
+      "idx": 143,
+      "start_ms": 1721707,
+      "end_ms": 1732770,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "最好的办法是让它有成本：不填就不给资源。说得具体一点，做内容这件事，最难的不是产出，是持续产出还不走形。",
+      "char_count": 52
+    },
+    {
+      "segment_id": "ep11-s0145",
+      "idx": 144,
+      "start_ms": 1733097,
+      "end_ms": 1743309,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "我不太愿意把它叫方法论，它更像一条纪律。我一直提醒团队，先问清楚不做什么，剩下的选择会容易很多。",
+      "char_count": 48
+    },
+    {
+      "segment_id": "ep11-s0146",
+      "idx": 145,
+      "start_ms": 1743710,
+      "end_ms": 1750305,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "我们后台收到最多的问题就是「道歉要具体」，今天正好请你拆一拆。",
+      "char_count": 31
+    },
+    {
+      "segment_id": "ep11-s0147",
+      "idx": 146,
+      "start_ms": 1750581,
+      "end_ms": 1765687,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "这件事我踩过两次坑，第二次才想清楚。道歉要具体，含糊的道歉会引发第二次危机。补一句，所以我给自己定的规矩是，先把最小可交付单元跑通，再谈规模。",
+      "char_count": 71
+    },
+    {
+      "segment_id": "ep11-s0148",
+      "idx": 147,
+      "start_ms": 1766053,
+      "end_ms": 1787116,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "有一家公司照着做，结果很有意思。远山文化传媒（虚构）的复盘会一开始没人愿意讲失败，后来改成先讲一个失败动作，会议才真正有用。换个角度看，有一次我们做了个笨办法，把每个环节的时间写下来，问题立刻现形。",
+      "char_count": 99
+    },
+    {
+      "segment_id": "ep11-s0149",
+      "idx": 148,
+      "start_ms": 1787485,
+      "end_ms": 1794506,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "等一下，六周就见效？你怎么避免它变成形式主义？这个说法我要抬个杠。",
+      "char_count": 33
+    },
+    {
+      "segment_id": "ep11-s0150",
+      "idx": 149,
+      "start_ms": 1794766,
+      "end_ms": 1804978,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "对起步的人来说，先做能被验证的小事，比做大计划有用。换句话说，数据不难看，难的是承认之前白做了。",
+      "char_count": 48
+    },
+    {
+      "segment_id": "ep11-s0151",
+      "idx": 150,
+      "start_ms": 1805401,
+      "end_ms": 1814762,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "说白了，是把运气变成可重复的动作。我宁愿要一个粗糙但能跑通的版本，也不要一个完美的方案。",
+      "char_count": 44
+    },
+    {
+      "segment_id": "ep11-s0152",
+      "idx": 151,
+      "start_ms": 1815031,
+      "end_ms": 1823541,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "手册封面上印着「星河会员空间（虚构）」的标志，但那本手册从头到尾没经过对方审核。",
+      "char_count": 40
+    },
+    {
+      "segment_id": "ep11-s0153",
+      "idx": 152,
+      "start_ms": 1823816,
+      "end_ms": 1827645,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "好，我们进入第七个部分：培训与意识。",
+      "char_count": 18
+    },
+    {
+      "segment_id": "ep11-s0154",
+      "idx": 153,
+      "start_ms": 1827932,
+      "end_ms": 1841549,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "我先把我的偏见摆出来：我认为「培训一年两次不够」被高估了，你同意吗？那实际操作里最难的是哪一步？团队里其他人会同意你这个判断吗？",
+      "char_count": 64
+    },
+    {
+      "segment_id": "ep11-s0155",
+      "idx": 154,
+      "start_ms": 1841838,
+      "end_ms": 1854603,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "我的做法比较土，但管用：培训一年两次不够，要变成每周的一个小动作。这里面有个前提，最容易犯的错，是把所有变量放在一起改。",
+      "char_count": 60
+    },
+    {
+      "segment_id": "ep11-s0156",
+      "idx": 155,
+      "start_ms": 1854894,
+      "end_ms": 1879149,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "去年有个很小的案例，特别典型。这个月月初我帮北辰商务空间（虚构）梳理过一遍口播稿，梳理完发现真正能复用的不到三成，剩下的都是重复劳动。所以问题不在能力，在有没有把动作固定下来。反过来说，把结论和依据分开写，能省掉一半的自我说服。",
+      "char_count": 114
+    },
+    {
+      "segment_id": "ep11-s0157",
+      "idx": 156,
+      "start_ms": 1879562,
+      "end_ms": 1888923,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "这个经验对刚起步的人可能不太友好。这套东西在口播稿上怎么落地？这是不是意味着要先做减法？",
+      "char_count": 44
+    },
+    {
+      "segment_id": "ep11-s0158",
+      "idx": 157,
+      "start_ms": 1889279,
+      "end_ms": 1899279,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "看两个信号：一是重复问题变少，二是新人上手变快。不过要承认，这条规矩我们写在墙上，谁都不能破。",
+      "char_count": 47
+    },
+    {
+      "segment_id": "ep11-s0159",
+      "idx": 158,
+      "start_ms": 1899635,
+      "end_ms": 1909635,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "我们后来把它写进了新人手册的第一页。更常见的情况是，能复述的流程才叫流程，剩下的都是个人手艺。",
+      "char_count": 47
+    },
+    {
+      "segment_id": "ep11-s0160",
+      "idx": 159,
+      "start_ms": 1909953,
+      "end_ms": 1923570,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "把话头拉到「我们会在周会上随机抽一条内容做合规复盘」，你在这个环节上有没有具体做法？听众里有人已经在做剪辑规范了，你给什么建议？",
+      "char_count": 64
+    },
+    {
+      "segment_id": "ep11-s0161",
+      "idx": 160,
+      "start_ms": 1923949,
+      "end_ms": 1942246,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "先给一个不那么好听的判断。我们会在周会上随机抽一条内容做合规复盘。它解决的不是效率问题，是判断标准的问题。换个角度看，很多团队卡住，不是因为不会做，而是因为同时改了三件事。",
+      "char_count": 86
+    },
+    {
+      "segment_id": "ep11-s0162",
+      "idx": 161,
+      "start_ms": 1942622,
+      "end_ms": 1970494,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "有个对照组，差别特别明显。青禾品牌顾问（虚构）的团队只有两个人，今年开春开始用固定模板做评论区运营，三周之后单条视频的平均停留时长翻了一倍，人没有增加。我们复盘的时候把这条写成了一句话：先做对，再做多。我一直提醒团队，任何流程，只要没人负责维护，三个月就会失效。",
+      "char_count": 131
+    },
+    {
+      "segment_id": "ep11-s0163",
+      "idx": 162,
+      "start_ms": 1970788,
+      "end_ms": 1978447,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "这个数字比我预期的高。你怎么判断这件事已经做到了位？那这个动作谁来负责？",
+      "char_count": 36
+    },
+    {
+      "segment_id": "ep11-s0164",
+      "idx": 163,
+      "start_ms": 1978803,
+      "end_ms": 1988803,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "先砍掉看起来最漂亮的那一块，它通常最贵。这里面有个前提，把它当成一道筛子，能筛掉八成无效动作。",
+      "char_count": 47
+    },
+    {
+      "segment_id": "ep11-s0165",
+      "idx": 164,
+      "start_ms": 1989212,
+      "end_ms": 1998360,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "这条经验我一般不外传，今天算破例。说得具体一点，我更看重可重复性，一次性爆发没有意义。",
+      "char_count": 43
+    },
+    {
+      "segment_id": "ep11-s0166",
+      "idx": 165,
+      "start_ms": 1998764,
+      "end_ms": 2011529,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "你能不能用一个真实的场景，说说「合规做得好」是怎么发生的？这个判断有数据支撑吗？那转介绍率在这套做法里，到底起什么作用？",
+      "char_count": 60
+    },
+    {
+      "segment_id": "ep11-s0167",
+      "idx": 166,
+      "start_ms": 2011842,
+      "end_ms": 2025884,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "我常跟团队说一句话，放在这儿正合适。合规做得好，内容反而更大胆，因为你知道边界在哪。说得再直白些，这里的因果很清楚：先减少，再变好。",
+      "char_count": 66
+    },
+    {
+      "segment_id": "ep11-s0168",
+      "idx": 167,
+      "start_ms": 2026174,
+      "end_ms": 2048514,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "拿我们自己的数据说话。我把十五期的评论区翻了一遍，出现频率最高的问题只有六个，我们却一直在回答别的。它说明一件事：看起来慢的路，往往是快的。反过来说，如果把这件事交给新人，他能不能在一周内独立完成，是唯一标准。",
+      "char_count": 105
+    },
+    {
+      "segment_id": "ep11-s0169",
+      "idx": 168,
+      "start_ms": 2048801,
+      "end_ms": 2061566,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "我记一下，这条可以做成模板。有没有一种情况，你反而会建议对方不要做？顺着这个逻辑，能落到一个人的具体动作上，才算讲清楚。",
+      "char_count": 60
+    },
+    {
+      "segment_id": "ep11-s0170",
+      "idx": 169,
+      "start_ms": 2061905,
+      "end_ms": 2074032,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "成立，但要砍掉一半。内容反而更大胆，因为你知道边界在哪。落到动作上，把私信咨询量拆到最小单元，是我见过最稳的做法。",
+      "char_count": 57
+    },
+    {
+      "segment_id": "ep11-s0171",
+      "idx": 170,
+      "start_ms": 2074336,
+      "end_ms": 2083272,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "这套东西听着简单，写下来只有半页纸。不过要承认，团队越大，越需要把判断标准写在外面。",
+      "char_count": 42
+    },
+    {
+      "segment_id": "ep11-s0172",
+      "idx": 171,
+      "start_ms": 2083628,
+      "end_ms": 2095117,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "我见过一份还没对外披露的表格，里面有一行是「合规整改的直接损失是二十七万元」，这种东西不应该出现在公开场合。",
+      "char_count": 54
+    },
+    {
+      "segment_id": "ep11-s0173",
+      "idx": 172,
+      "start_ms": 2095531,
+      "end_ms": 2102552,
+      "speaker_id": "S1",
+      "speaker_name": "严可（虚构）",
+      "text": "今天就讲到这儿，讲义会整理成文字版发在栏目里，有问题在评论区留言。",
+      "char_count": 33
+    },
+    {
+      "segment_id": "ep11-s0174",
+      "idx": 173,
+      "start_ms": 2102923,
+      "end_ms": 2106114,
+      "speaker_id": "S2",
+      "speaker_name": "林一舟（虚构）",
+      "text": "今天聊得很实在，感谢你抽时间。",
+      "char_count": 15
+    }
+  ],
+  "duration_ms": 2106114,
+  "char_count": 9610
+}

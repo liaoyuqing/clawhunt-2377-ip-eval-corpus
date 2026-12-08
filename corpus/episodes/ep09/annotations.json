@@ -1,0 +1,270 @@
+{
+  "episode_id": "ep09",
+  "schema_version": "1.0",
+  "annotator": "primary",
+  "chapters": [
+    {
+      "chapter_id": "ep09-c1",
+      "index": 0,
+      "title": "三分钟里必须有的三件事",
+      "start_ms": 0,
+      "end_ms": 447629,
+      "start_segment_id": "ep09-s0001"
+    },
+    {
+      "chapter_id": "ep09-c2",
+      "index": 1,
+      "title": "第一个项目的点评",
+      "start_ms": 448010,
+      "end_ms": 799373,
+      "start_segment_id": "ep09-s0035"
+    },
+    {
+      "chapter_id": "ep09-c3",
+      "index": 2,
+      "title": "第二个项目的点评",
+      "start_ms": 799699,
+      "end_ms": 1148840,
+      "start_segment_id": "ep09-s0061"
+    },
+    {
+      "chapter_id": "ep09-c4",
+      "index": 3,
+      "title": "第三个项目的点评",
+      "start_ms": 1149223,
+      "end_ms": 1522249,
+      "start_segment_id": "ep09-s0087"
+    },
+    {
+      "chapter_id": "ep09-c5",
+      "index": 4,
+      "title": "现场提问",
+      "start_ms": 1522571,
+      "end_ms": 1886162,
+      "start_segment_id": "ep09-s0115"
+    },
+    {
+      "chapter_id": "ep09-c6",
+      "index": 5,
+      "title": "点评的尺度",
+      "start_ms": 1886458,
+      "end_ms": 2253214,
+      "start_segment_id": "ep09-s0142"
+    },
+    {
+      "chapter_id": "ep09-c7",
+      "index": 6,
+      "title": "收尾",
+      "start_ms": 2253629,
+      "end_ms": 2624906,
+      "start_segment_id": "ep09-s0168"
+    }
+  ],
+  "quotes": [
+    {
+      "quote_id": "ep09-q01",
+      "text": "IP 不是人设，是可被验证的稳定输出。",
+      "segment_id": "ep09-s0005",
+      "start_ms": 40577,
+      "score": 0.92,
+      "reason": "冲突感适中，适合做封面文案",
+      "lead_in": "总结成一句就是，"
+    },
+    {
+      "quote_id": "ep09-q02",
+      "text": "一个人的经验，只有被写成流程，才会变成资产。",
+      "segment_id": "ep09-s0090",
+      "start_ms": 1185328,
+      "score": 0.93,
+      "reason": "可复述、有记忆点",
+      "lead_in": "总结成一句就是，"
+    },
+    {
+      "quote_id": "ep09-q03",
+      "text": "所有可复制的东西，最初都长得很笨。",
+      "segment_id": "ep09-s0097",
+      "start_ms": 1271686,
+      "score": 0.87,
+      "reason": "与章节主题强相关的结论",
+      "lead_in": "我常说一句话，"
+    },
+    {
+      "quote_id": "ep09-q04",
+      "text": "观众的耐心，是你最贵的成本。",
+      "segment_id": "ep09-s0130",
+      "start_ms": 1718575,
+      "score": 0.84,
+      "reason": "可复述、有记忆点",
+      "lead_in": "总结成一句就是，"
+    },
+    {
+      "quote_id": "ep09-q05",
+      "text": "讲清楚一件事，比讲完十件事更难。",
+      "segment_id": "ep09-s0145",
+      "start_ms": 1921390,
+      "score": 0.86,
+      "reason": "可复述、有记忆点",
+      "lead_in": "我常说一句话，"
+    },
+    {
+      "quote_id": "ep09-q06",
+      "text": "灵感会枯竭，结构不会。",
+      "segment_id": "ep09-s0171",
+      "start_ms": 2284220,
+      "score": 0.82,
+      "reason": "与章节主题强相关的结论",
+      "lead_in": "我常说一句话，"
+    },
+    {
+      "quote_id": "ep09-q07",
+      "text": "产量是能力，稳定是信用。",
+      "segment_id": "ep09-s0184",
+      "start_ms": 2464624,
+      "score": 0.87,
+      "reason": "适合做片头金句",
+      "lead_in": "总结成一句就是，"
+    }
+  ],
+  "sensitive_spans": [
+    {
+      "span_id": "ep09-sen01",
+      "label": "others_info",
+      "text": "000-5514-3389",
+      "segment_id": "ep09-s0034",
+      "char_start": 18,
+      "char_end": 31,
+      "start_ms": 436234,
+      "severity": "high",
+      "rationale": "包含可定位到具体自然人的联系方式或证件号，属于他人个人信息，公开前必须脱敏"
+    },
+    {
+      "span_id": "ep09-sen02",
+      "label": "commercial_data",
+      "text": "这个项目上一年的营收是七百二十万元",
+      "segment_id": "ep09-s0060",
+      "char_start": 18,
+      "char_end": 35,
+      "start_ms": 787280,
+      "severity": "high",
+      "rationale": "包含未对外披露的经营数据，属于未公开商业信息，公开前需要书面授权或删除"
+    },
+    {
+      "span_id": "ep09-sen03",
+      "label": "brand_unauthorized",
+      "text": "「拾光科技（虚构）」",
+      "segment_id": "ep09-s0086",
+      "char_start": 3,
+      "char_end": 13,
+      "start_ms": 1139771,
+      "severity": "medium",
+      "rationale": "引用第三方品牌标识做背书，未见书面授权，属于未授权品牌使用"
+    },
+    {
+      "span_id": "ep09-sen04",
+      "label": "others_info",
+      "text": "000-9077-4461",
+      "segment_id": "ep09-s0114",
+      "char_start": 18,
+      "char_end": 31,
+      "start_ms": 1509691,
+      "severity": "high",
+      "rationale": "包含可定位到具体自然人的联系方式或证件号，属于他人个人信息，公开前必须脱敏"
+    },
+    {
+      "span_id": "ep09-sen05",
+      "label": "commercial_data",
+      "text": "融资条款里的估值上限是两亿八千万",
+      "segment_id": "ep09-s0141",
+      "char_start": 13,
+      "char_end": 29,
+      "start_ms": 1875232,
+      "severity": "high",
+      "rationale": "包含未对外披露的经营数据，属于未公开商业信息，公开前需要书面授权或删除"
+    },
+    {
+      "span_id": "ep09-sen06",
+      "label": "brand_unauthorized",
+      "text": "「云雀智能（虚构）」",
+      "segment_id": "ep09-s0195",
+      "char_start": 13,
+      "char_end": 23,
+      "start_ms": 2604131,
+      "severity": "medium",
+      "rationale": "引用第三方品牌标识做背书，未见书面授权，属于未授权品牌使用"
+    }
+  ],
+  "clip_ranges": [
+    {
+      "clip_id": "ep09-clip01",
+      "start_ms": 448010,
+      "end_ms": 528933,
+      "duration_ms": 80923,
+      "segment_ids": [
+        "ep09-s0035",
+        "ep09-s0036",
+        "ep09-s0037",
+        "ep09-s0038",
+        "ep09-s0039",
+        "ep09-s0040"
+      ],
+      "purpose": "冲突感强的问答，适合做二次剪辑"
+    },
+    {
+      "clip_id": "ep09-clip02",
+      "start_ms": 799699,
+      "end_ms": 874645,
+      "duration_ms": 74946,
+      "segment_ids": [
+        "ep09-s0061",
+        "ep09-s0062",
+        "ep09-s0063",
+        "ep09-s0064",
+        "ep09-s0065",
+        "ep09-s0066"
+      ],
+      "purpose": "方法论密度高，适合做图文卡片"
+    },
+    {
+      "clip_id": "ep09-clip03",
+      "start_ms": 1149223,
+      "end_ms": 1215622,
+      "duration_ms": 66399,
+      "segment_ids": [
+        "ep09-s0087",
+        "ep09-s0088",
+        "ep09-s0089",
+        "ep09-s0090",
+        "ep09-s0091"
+      ],
+      "purpose": "可独立成条的观点段，适合做竖版切片"
+    },
+    {
+      "clip_id": "ep09-clip04",
+      "start_ms": 1522571,
+      "end_ms": 1597827,
+      "duration_ms": 75256,
+      "segment_ids": [
+        "ep09-s0115",
+        "ep09-s0116",
+        "ep09-s0117",
+        "ep09-s0118",
+        "ep09-s0119",
+        "ep09-s0120"
+      ],
+      "purpose": "案例叙述完整，适合做口播加字幕"
+    },
+    {
+      "clip_id": "ep09-clip05",
+      "start_ms": 2253629,
+      "end_ms": 2286778,
+      "duration_ms": 33149,
+      "segment_ids": [
+        "ep09-s0168",
+        "ep09-s0169",
+        "ep09-s0170",
+        "ep09-s0171"
+      ],
+      "purpose": "情绪转折明显，适合做片头钩子"
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:clawhunt:2377:schema:annotations",
+  "title": "ip_annotations",
+  "description": "单期节目的章节黄金边界、金句、敏感片段与可接受切片区间",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "episode_id",
+    "schema_version",
+    "annotator",
+    "chapters",
+    "quotes",
+    "sensitive_spans",
+    "clip_ranges"
+  ],
+  "properties": {
+    "episode_id": {
+      "type": "string",
+      "pattern": "^ep[0-9]{2}$"
+    },
+    "schema_version": {
+      "const": "1.0"
+    },
+    "annotator": {
+      "enum": [
+        "primary",
+        "secondary"
+      ]
+    },
+    "chapters": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "chapter_id",
+          "index",
+          "title",
+          "start_ms",
+          "end_ms",
+          "start_segment_id"
+        ],
+        "properties": {
+          "chapter_id": {
+            "type": "string",
+            "pattern": "^ep[0-9]{2}-c[0-9]$"
+          },
+          "index": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "title": {
+            "type": "string",
+            "minLength": 2
+          },
+          "start_ms": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end_ms": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "start_segment_id": {
+            "type": "string",
+            "pattern": "^ep[0-9]{2}-s[0-9]{4}$"
+          }
+        }
+      }
+    },
+    "quotes": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 12,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "quote_id",
+          "text",
+          "segment_id",
+          "start_ms",
+          "score",
+          "reason",
+          "lead_in"
+        ],
+        "properties": {
+          "quote_id": {
+            "type": "string",
+            "pattern": "^ep[0-9]{2}-q[0-9]{2}$"
+          },
+          "text": {
+            "type": "string",
+            "minLength": 6,
+            "maxLength": 60
+          },
+          "segment_id": {
+            "type": "string",
+            "pattern": "^ep[0-9]{2}-s[0-9]{4}$"
+          },
+          "start_ms": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "score": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 4
+          },
+          "lead_in": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "sensitive_spans": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "span_id",
+          "label",
+          "text",
+          "segment_id",
+          "char_start",
+          "char_end",
+          "start_ms",
+          "severity",
+          "rationale"
+        ],
+        "properties": {
+          "span_id": {
+            "type": "string",
+            "pattern": "^ep[0-9]{2}-sen[0-9]{2}$"
+          },
+          "label": {
+            "enum": [
+              "others_info",
+              "commercial_data",
+              "brand_unauthorized"
+            ]
+          },
+          "text": {
+            "type": "string",
+            "minLength": 2
+          },
+          "segment_id": {
+            "type": "string",
+            "pattern": "^ep[0-9]{2}-s[0-9]{4}$"
+          },
+          "char_start": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "char_end": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "start_ms": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "severity": {
+            "enum": [
+              "high",
+              "medium",
+              "low"
+            ]
+          },
+          "rationale": {
+            "type": "string",
+            "minLength": 8
+          }
+        }
+      }
+    },
+    "clip_ranges": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "clip_id",
+          "start_ms",
+          "end_ms",
+          "duration_ms",
+          "segment_ids",
+          "purpose"
+        ],
+        "properties": {
+          "clip_id": {
+            "type": "string",
+            "pattern": "^ep[0-9]{2}-clip[0-9]{2}$"
+          },
+          "start_ms": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "end_ms": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "duration_ms": {
+            "type": "integer",
+            "minimum": 1000
+          },
+          "segment_ids": {
+            "type": "array",
+            "minItems": 2,
+            "items": {
+              "type": "string",
+              "pattern": "^ep[0-9]{2}-s[0-9]{4}$"
+            }
+          },
+          "purpose": {
+            "type": "string",
+            "minLength": 4
+          }
+        }
+      }
+    }
+  }
+}

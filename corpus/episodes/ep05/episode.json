@@ -1,0 +1,34 @@
+{
+  "episode_id": "ep05",
+  "title": "个人 IP 的商业化边界",
+  "format": "interview",
+  "series": "对谈",
+  "language": "zh-CN",
+  "speakers": [
+    {
+      "speaker_id": "S1",
+      "name": "林一舟（虚构）",
+      "role": "host",
+      "voice": "zh-CN-Huihui",
+      "rate": "1.00",
+      "pitch": "+0%"
+    },
+    {
+      "speaker_id": "S2",
+      "name": "郑一诺（虚构）",
+      "role": "guest",
+      "voice": "zh-CN-Kangkang",
+      "rate": "1.02",
+      "pitch": "+0%"
+    }
+  ],
+  "duration_ms": 2371019,
+  "segment_count": 190,
+  "char_count": 10608,
+  "chapter_count": 7,
+  "quote_count": 6,
+  "sensitive_count": 6,
+  "clip_count": 4,
+  "audio_file": null,
+  "fictional_notice": "全部人物、企业、品牌均为虚构，联系方式为明显不存在的号段，仅用于评测"
+}

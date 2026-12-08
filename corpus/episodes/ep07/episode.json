@@ -1,0 +1,50 @@
+{
+  "episode_id": "ep07",
+  "title": "会员空间开放日：企业内容共创工作坊",
+  "format": "live",
+  "series": "现场版",
+  "language": "zh-CN",
+  "speakers": [
+    {
+      "speaker_id": "S1",
+      "name": "林一舟（虚构）",
+      "role": "host",
+      "voice": "zh-CN-Huihui",
+      "rate": "1.00",
+      "pitch": "+0%"
+    },
+    {
+      "speaker_id": "S2",
+      "name": "韩枫（虚构）",
+      "role": "guest",
+      "voice": "zh-CN-Kangkang",
+      "rate": "0.98",
+      "pitch": "+0%"
+    },
+    {
+      "speaker_id": "S3",
+      "name": "唐予（虚构）",
+      "role": "guest",
+      "voice": "zh-CN-Yaoyao",
+      "rate": "1.02",
+      "pitch": "+0%"
+    },
+    {
+      "speaker_id": "S4",
+      "name": "秦立（虚构）",
+      "role": "guest",
+      "voice": "zh-CN-Kangkang",
+      "rate": "1.06",
+      "pitch": "+8%"
+    }
+  ],
+  "duration_ms": 2607110,
+  "segment_count": 196,
+  "char_count": 10921,
+  "chapter_count": 7,
+  "quote_count": 6,
+  "sensitive_count": 6,
+  "clip_count": 5,
+  "audio_file": "audio/ep07.wav",
+  "fictional_notice": "全部人物、企业、品牌均为虚构，联系方式为明显不存在的号段，仅用于评测"
+}
